@@ -1,0 +1,14 @@
+.site-search-results{position:fixed;z-index:9999;overflow-y:auto;background:#fff;border:1px solid #eaeaea;border-radius:10px;box-shadow:0 12px 32px #0002;padding:6px;font-family:'Noto Sans KR',sans-serif}
+.site-search-results[hidden]{display:none}
+.site-search-results a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;color:#1a1a1a;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.site-search-results a:hover,.site-search-results a[aria-selected=true]{background:#f4ede4}
+.site-search-category{display:block;color:#666;font-size:11px;margin-bottom:3px}
+.site-search-message{padding:12px;font-size:13px;color:#555}
+[data-site-search]{min-width:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #1e3a2f!important;outline-offset:3px}
+.related-records{border-top:1px solid #eaeaea;padding-top:24px;margin-top:16px}
+.related-records h2{font-size:18px;margin:0 0 12px}
+.related-records ul{padding-left:20px;display:grid;gap:10px}
+.related-records a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.post-dates{font-size:12px;color:#666;margin-top:4px}
+@media(max-width:639px){.site-search-wrap{width:136px!important;flex-shrink:0}.site-search-wrap input{font-size:12px}.site-logo-title{font-size:20px!important}.site-logo-subtitle{font-size:9px!important}}

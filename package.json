@@ -2,6 +2,18 @@
   "name": "secret-general-store",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.js"
+    "build": "node scripts/build.js",
+    "build:offline": "node scripts/build.js --offline",
+    "test": "node --test scripts/content.test.js",
+    "preview": "node scripts/preview.js"
+  },
+  "dependencies": {
+    "sanitize-html": "2.18.2"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  },
+  "engines": {
+    "node": ">=24 <25"
   }
 }

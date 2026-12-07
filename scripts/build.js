@@ -2,15 +2,19 @@
  * 비밀 잡화점 정적 사이트 빌더
  *  - 구글 시트(웹 게시 CSV)를 읽어 posts/{slug}.html, category/{slug}.html, index.html 을 생성합니다.
  *  - 템플릿: templates/*.tpl.html  (플레이스홀더: {{TITLE}}, {{BODY}}, {{CARDS}} 등)
- *  - 오프라인이면 마지막으로 받은 data/sheet.csv 를 사용합니다.
+ *  - 원본 수신/검증 실패 시 종료합니다. --offline에서만 로컬 CSV를 사용합니다.
  */
 const fs = require('fs');
 const path = require('path');
-const { parseCSV } = require('./csv');
+const { parsePosts } = require('./content');
+const { validateOutput } = require('./validate-output');
 
-const ROOT = path.resolve(__dirname, '..');
+async function build(options = {}) {
+const ROOT = path.resolve(options.root || path.resolve(__dirname, '..'));
+const now = options.now || new Date().toISOString();
 const SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vStAETGqwhy2ux_FQAzPeS_bPUu_pIk_F7n79vO7LKCgAZ1KYHnqJ37WX5c2Higqtzx8gG6HBq7zouS/pub?gid=1254534939&single=true&output=csv';
 const CACHE = path.join(ROOT, 'data', 'sheet.csv');
+const HISTORY = path.join(ROOT, 'data', 'content-history.json');
 const REL = 'sponsored nofollow noopener';
 const SITE_URL = (process.env.SITE_URL || 'https://secret-general-store.vercel.app').replace(/\/+$/, '');
 
@@ -27,52 +31,26 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const stripTags = s => s.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 const safeUrl = u => (/^https?:\/\//i.test((u || '').trim()) ? u.trim() : '#');
 
-async function loadCSV() {
-  try {
-    const res = await fetch(SHEET_CSV_URL);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const text = await res.text();
-    fs.mkdirSync(path.dirname(CACHE), { recursive: true });
-    fs.writeFileSync(CACHE, text, 'utf8');
-    console.log('[fetch] 구글 시트 CSV 수신 완료');
-    return text;
-  } catch (e) {
-    if (!fs.existsSync(CACHE)) throw e;
-    console.warn('[fetch] 실패(' + e.message + ') -> 캐시 data/sheet.csv 사용');
-    return fs.readFileSync(CACHE, 'utf8');
+const IDENTITY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'identity.json'), 'utf8'));
+let history;
+function toPosts(csv, extra={}) { return parsePosts(csv,CATEGORIES,IDENTITY,{history,now,...extra}); }
+function readHistory() {
+  if(fs.existsSync(HISTORY)) {
+    const saved=JSON.parse(fs.readFileSync(HISTORY,'utf8'));
+    if(saved.version!==1||!saved.posts)throw new Error('변경 기록 파일이 올바르지 않습니다.');
+    return saved;
   }
+  if(fs.existsSync(CACHE))return parsePosts(fs.readFileSync(CACHE,'utf8'),CATEGORIES,IDENTITY,{seed:true,now}).history;
+  return {version:1,posts:{}};
 }
-
-function toPosts(csv) {
-  const rows = parseCSV(csv);
-  const head = rows[0].map(h => h.trim());
-  const idx = (...names) => head.findIndex(h => names.includes(h));
-  const col = {
-    slug: idx('슬러그'), cat: idx('카테고리'), title: idx('제목'), body: idx('원고(본문)', '원고', '본문'),
-    img: idx('썸네일', '대표이미지'), link: idx('쇼핑링크', '쇼핑링크1'),
-  };
-  for (const [k, v] of Object.entries(col)) if (v < 0) throw new Error('시트 컬럼 누락: ' + k);
-  const seen = new Set();
-  const posts = [];
-  rows.slice(1).forEach((r, n) => {
-    const slug = (r[col.slug] || '').trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '');
-    const catName = (r[col.cat] || '').replace(/\s/g, '');
-    const cat = catByName[catName];
-    if (!slug || !r[col.title]) { console.warn(`[skip] ${n + 2}행: 슬러그/제목 없음`); return; }
-    if (!cat) { console.warn(`[skip] ${n + 2}행: 알 수 없는 카테고리 "${r[col.cat]}"`); return; }
-    if (seen.has(slug)) { console.warn(`[skip] ${n + 2}행: 슬러그 중복 ${slug}`); return; }
-    seen.add(slug);
-    const body = (r[col.body] || '').replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son\w+="[^"]*"/gi, '');
-    const firstP = (body.match(/<p[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || body;
-    const text = stripTags(firstP);
-    posts.push({
-      slug, cat, title: r[col.title].trim(), body, image: (r[col.img] || '').trim(), link: safeUrl(r[col.link]),
-      excerpt: text.length > 110 ? text.slice(0, 110).trim() + '…' : text,
-      desc: text.length > 150 ? text.slice(0, 150).trim() + '…' : text,
-      minutes: Math.max(1, Math.round(stripTags(body).length / 500)),
-    });
-  });
-  return posts;
+async function loadCSV() {
+  if(options.csv!==undefined)return options.csv;
+  if(options.input)return fs.readFileSync(path.resolve(options.input),'utf8');
+  if(options.offline){console.log('[input] 명시적으로 선택한 로컬 CSV');return fs.readFileSync(CACHE,'utf8');}
+  const response=await (options.fetchImpl||fetch)(SHEET_CSV_URL,{signal:AbortSignal.timeout(15000)});
+  if(!response.ok)throw new Error('원본 CSV 다운로드 실패: HTTP '+response.status);
+  const csv=await response.text();
+  console.log('[fetch] 원본 시트 CSV 수신; 검증 후 사용');return csv;
 }
 
 // ---------- 공통 조각 ----------
@@ -143,12 +121,12 @@ const EMPTY = cls => `<p class="${cls} text-sm text-ink-muted py-8">아직 등�
 
 function shoppingBox(p, kind) {
   const mid = kind === 'middle';
-  const badge = mid ? '#실사용 검증' : '#에디터 최종 추천';
-  const sub = mid ? `${p.cat.name} · 실사용 데이터 분석` : `${p.cat.name} · 네이버 쇼핑 연동`;
+  const badge = mid ? '#상품 정보' : '#구매 전 확인';
+  const sub = mid ? `${p.cat.name} · 구성과 사용 조건` : `${p.cat.name} · 네이버 쇼핑 연동`;
   const btnCls = mid
     ? 'w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-primary-container hover:bg-secondary text-white font-label-md text-label-md font-medium transition-colors shadow-sm text-center'
     : 'w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-lg bg-ink-primary hover:bg-primary-container text-white font-label-md text-label-md font-medium transition-colors shadow-sm text-center group';
-  const btnText = mid ? '실물 디테일 보러가기' : '네이버 쇼핑 공식 확인하기';
+  const btnText = mid ? '실물 디테일 보러가기' : '네이버 쇼핑에서 상품 확인하기';
   const arrow = mid ? 'text-[18px]' : 'text-[18px] group-hover:translate-x-1 transition-transform';
   return `<aside aria-label="추천 상품" class="my-6 bg-surface-card rounded-xl border border-gray-200 p-6 sm:p-7 shadow-[0_4px_20px_-2px_rgba(0,0,0,0.05)] transition-all hover:shadow-[0_8px_24px_-4px_rgba(0,0,0,0.08)]">
 <div class="flex flex-col sm:flex-row gap-5 items-start sm:items-center">
@@ -166,7 +144,7 @@ function shoppingBox(p, kind) {
 }
 
 function renderBody(p) {
-  let body = p.body.replace(/<a\s+([^>]*href="https?:[^"]*"[^>]*)>/gi, (m, a) => `<a ${a.replace(/\s(target|rel)="[^"]*"/g, '')} target="_blank" rel="${REL}">`);
+  let body = p.body;
   const MARK = /<!--\s*SHOPPING_BOX_MIDDLE\s*-->/;
   const wrap = s => {
     if (!s.trim()) return '';
@@ -200,73 +178,104 @@ function fill(tpl, map, name) {
   return out;
 }
 
-// ---------- 검색 (클라이언트 JS, 포스트 데이터 인라인) ----------
+// ---------- 공통 검색 파일 및 관련 글 ----------
 function searchSnippet(posts, root) {
-  const data = posts.map(p => ({ t: p.title, c: p.cat.name, u: `${root}posts/${p.slug}.html`, k: (p.title + ' ' + p.cat.name + ' ' + p.excerpt).toLowerCase() }));
-  const json = JSON.stringify(data).replace(/</g, '\\u003c');
-  const js = `(function(){var D=${json};var box=document.createElement('div');box.setAttribute('role','listbox');box.id='site-search-results';box.style.cssText='position:fixed;z-index:9999;display:none;max-height:360px;overflow-y:auto;background:#fff;border:1px solid #EAEAEA;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.12);padding:6px;font-family:"Noto Sans KR",sans-serif';document.body.appendChild(box);var cur=null;
-function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function pos(i){var r=i.getBoundingClientRect();box.style.left=r.left+'px';box.style.top=(r.bottom+6)+'px';box.style.width=Math.max(r.width,320)+'px'}
-function render(i){var q=i.value.trim().toLowerCase();if(!q){box.style.display='none';return}var w=q.split(/\\s+/);var m=D.filter(function(p){return w.every(function(x){return p.k.indexOf(x)>-1})}).slice(0,8);pos(i);cur=i;box.innerHTML=m.length?m.map(function(p){return '<a href="'+p.u+'" role="option" style="display:block;padding:10px 12px;border-radius:8px;text-decoration:none;color:#1A1A1A" onmouseover="this.style.background=\\'#F4EDE4\\'" onmouseout="this.style.background=\\'transparent\\'"><span style="display:block;font-size:11px;color:#888">'+esc(p.c)+'</span><span style="display:block;font-size:14px;font-weight:500;line-height:1.4">'+esc(p.t)+'</span></a>'}).join(''):'<div style="padding:12px;font-size:13px;color:#888">검색 결과가 없습니다.</div>';box.style.display='block'}
-var ins=document.querySelectorAll('[data-site-search]');for(var n=0;n<ins.length;n++){(function(i){i.addEventListener('input',function(){render(i)});i.addEventListener('focus',function(){render(i)});i.addEventListener('keydown',function(e){if(e.key==='Escape'){box.style.display='none'}else if(e.key==='Enter'){var a=box.querySelector('a');if(a){e.preventDefault();location.href=a.getAttribute('href')}}})})(ins[n])}
-document.addEventListener('click',function(e){if(!box.contains(e.target)&&!e.target.hasAttribute('data-site-search'))box.style.display='none'});
-window.addEventListener('resize',function(){if(cur&&box.style.display!=='none')pos(cur)});window.addEventListener('scroll',function(){if(cur&&box.style.display!=='none')pos(cur)},{passive:true});})();`;
-  return `<script>${js}</script>`;
+  return '<script defer src="'+root+'assets/search.js"></script><script defer src="'+root+'assets/site.js"></script>';
+}
+function relatedRecords(p, posts) {
+  const related=p.related.map(slug=>posts.find(q=>q.slug===slug)).filter(Boolean);
+  if(!related.length)return '';
+  return '<aside class="related-records" aria-label="관련 글"><h2>함께 살펴볼 기록</h2><ul>'+related.map(q=>'<li><a href="../posts/'+q.slug+'.html">'+esc(q.title)+'</a></li>').join('')+'</ul></aside>';
+}
+function dates(p) {
+  const items=[];
+  if(p.publishedAt)items.push('작성 <time datetime="'+esc(p.publishedAt)+'">'+esc(p.publishedAt.slice(0,10))+'</time>');
+  if(p.modifiedAt)items.push('수정 <time datetime="'+esc(p.modifiedAt)+'">'+esc(new Date(p.modifiedAt).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'}))+'</time>');
+  return items.length?'<p class="post-dates">'+items.join(' · ')+'</p>':'';
 }
 
 // ---------- SEO 파일 ----------
 const xmlEsc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+function newest(posts) {
+  return posts.map(p=>p.modifiedAt||p.publishedAt).filter(Boolean).sort((a,b)=>+new Date(b)-+new Date(a))[0]||'';
+}
 function generateSitemap(posts) {
-  const today = new Date().toISOString().slice(0, 10);
-  const urls = [`${SITE_URL}/`, ...CATEGORIES.map(c => `${SITE_URL}/category/${c.slug}.html`), ...posts.map(p => `${SITE_URL}/posts/${p.slug}.html`)];
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-    urls.map(u => `  <url><loc>${xmlEsc(u)}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n';
-  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml, 'utf8');
+  const records=[{url:SITE_URL+'/',date:newest(posts)},...CATEGORIES.map(c=>({url:SITE_URL+'/category/'+c.slug+'.html',date:newest(posts.filter(p=>p.cat===c))})),...posts.map(p=>({url:SITE_URL+'/posts/'+p.slug+'.html',date:p.modifiedAt||p.publishedAt}))];
+  const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+records.map(r=>'  <url><loc>'+xmlEsc(r.url)+'</loc>'+(r.date?'<lastmod>'+xmlEsc(r.date)+'</lastmod>':'')+'</url>').join('\n')+'\n</urlset>\n';
+  fs.writeFileSync(path.join(OUTPUT,'sitemap.xml'),xml,'utf8');
 }
-
 function generateRss(posts) {
-  const now = new Date().toUTCString();
-  const items = posts.map(p => `    <item>\n      <title>${xmlEsc(p.title)}</title>\n      <link>${SITE_URL}/posts/${p.slug}.html</link>\n      <guid isPermaLink="true">${SITE_URL}/posts/${p.slug}.html</guid>\n      <category>${xmlEsc(p.cat.name)}</category>\n      <description>${xmlEsc(p.desc)}</description>\n      <pubDate>${now}</pubDate>\n    </item>`).join('\n');
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n    <title>비밀 잡화점 | The Secret Sundries</title>\n    <link>${SITE_URL}/</link>\n    <description>일상의 불편을 해결하는 도구를 기록하는 비밀 잡화점</description>\n    <language>ko-KR</language>\n    <lastBuildDate>${now}</lastBuildDate>\n${items}\n  </channel>\n</rss>\n`;
-  fs.writeFileSync(path.join(ROOT, 'rss.xml'), xml, 'utf8');
+  const ordered=posts.slice().sort((a,b)=>(+new Date(b.publishedAt||0))-(+new Date(a.publishedAt||0)));
+  const items=ordered.map(p=>'    <item>\n<title>'+xmlEsc(p.title)+'</title><link>'+SITE_URL+'/posts/'+p.slug+'.html</link><guid isPermaLink="true">'+SITE_URL+'/posts/'+p.slug+'.html</guid><category>'+xmlEsc(p.cat.name)+'</category><description>'+xmlEsc(p.desc)+'</description>'+(p.publishedAt?'<pubDate>'+new Date(p.publishedAt).toUTCString()+'</pubDate>':'')+'\n</item>').join('\n');
+  const updated=newest(posts);
+  const xml='<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>비밀 잡화점 | The Secret Sundries</title><link>'+SITE_URL+'/</link><description>일상의 불편을 해결하는 도구를 기록하는 비밀 잡화점</description><language>ko-KR</language>'+(updated?'<lastBuildDate>'+new Date(updated).toUTCString()+'</lastBuildDate>':'')+'\n'+items+'\n</channel></rss>\n';
+  fs.writeFileSync(path.join(OUTPUT,'rss.xml'),xml,'utf8');
+}
+function generateRobots(){fs.writeFileSync(path.join(OUTPUT,'robots.txt'),'User-agent: *\nAllow: /\n\nSitemap: '+SITE_URL+'/sitemap.xml\n','utf8');}
+let OUTPUT;
+function safeRemove(dir) {
+  const resolved=path.resolve(dir);
+  if(path.dirname(resolved)!==ROOT||!/^\.build-(stage|previous)-[a-z0-9-]+$/.test(path.basename(resolved)))throw new Error('허용되지 않은 정리 경로: '+resolved);
+  fs.rmSync(resolved,{recursive:true,force:true});
+}
+function commitOutput(stage,csv,contentHistory) {
+  const previous=path.join(ROOT,'.build-previous-'+process.pid+'-'+Date.now());
+  const files=['posts','category','assets','index.html','sitemap.xml','rss.xml','robots.txt','data/sheet.csv','data/content-history.json'];
+  fs.mkdirSync(previous,{recursive:true});
+  fs.mkdirSync(path.join(stage,'data'),{recursive:true});fs.writeFileSync(path.join(stage,'data/sheet.csv'),csv,'utf8');
+  fs.writeFileSync(path.join(stage,'data/content-history.json'),JSON.stringify(contentHistory,null,2)+'\n','utf8');
+  const moved=[],installed=[];
+  try{
+    for(const name of files){
+      const target=path.join(ROOT,name),old=path.join(previous,name);
+      fs.mkdirSync(path.dirname(old),{recursive:true});
+      if(fs.existsSync(target)){fs.renameSync(target,old);moved.push(name);}
+      fs.renameSync(path.join(stage,name),target);installed.push(name);
+    }
+  }catch(error){
+    for(const name of installed.reverse())fs.renameSync(path.join(ROOT,name),path.join(stage,name));
+    for(const name of moved.reverse())fs.renameSync(path.join(previous,name),path.join(ROOT,name));
+    throw error;
+  }
+  safeRemove(previous);
 }
 
-function generateRobots() {
-  fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`, 'utf8');
-}
-
-function emptyDir(dir) {
-  fs.mkdirSync(dir, { recursive: true });
-  for (const f of fs.readdirSync(dir)) if (f.endsWith('.html')) fs.unlinkSync(path.join(dir, f));
-}
-
-(async function main() {
-  const posts = toPosts(await loadCSV());
+  const csv = await loadCSV();
+  history = readHistory();
+  const posts = toPosts(csv);
+  OUTPUT=path.join(ROOT,'.build-stage-'+process.pid+'-'+Date.now());
+  fs.mkdirSync(path.join(OUTPUT,'posts'),{recursive:true});
+  fs.mkdirSync(path.join(OUTPUT,'category'),{recursive:true});
+  fs.mkdirSync(path.join(OUTPUT,'assets'),{recursive:true});
+  fs.copyFileSync(path.join(ROOT,'favicon.svg'),path.join(OUTPUT,'favicon.svg'));
+  try {
   console.log(`[parse] 유효한 글 ${posts.length}개`);
   const tpl = n => fs.readFileSync(path.join(ROOT, 'templates', n + '.tpl.html'), 'utf8');
   const T = { post: tpl('post'), category: tpl('category'), index: tpl('index') };
 
   // 1) 상세 페이지
-  emptyDir(path.join(ROOT, 'posts'));
+
   posts.forEach((p, i) => {
     const jsonld = JSON.stringify({
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, articleSection: p.cat.name,
-      image: p.image, author: { '@type': 'Organization', name: '비밀 잡화점 에디터 큐레이션' },
+      description:p.desc, url:SITE_URL+'/posts/'+p.slug+'.html', mainEntityOfPage:{'@type':'WebPage','@id':SITE_URL+'/posts/'+p.slug+'.html'},
+      ...(p.publishedAt?{datePublished:p.publishedAt}:{}), ...(p.modifiedAt?{dateModified:p.modifiedAt}:{}),
+      ...(p.sources.length?{citation:p.sources.map(s=>s.url)}:{}), image: p.image, author: { '@type': 'Organization', name: '비밀 잡화점 에디터 큐레이션' },
       publisher: { '@type': 'Organization', name: '비밀 잡화점 The Secret Sundries' }, inLanguage: 'ko-KR',
     }).replace(/</g, '\\u003c');
     const html = fill(T.post, {
       ROOT: '../', SITE_URL, CANONICAL: `${SITE_URL}/posts/${p.slug}.html`, TITLE: esc(p.title), DESC: esc(p.desc), IMAGE: esc(p.image), JSONLD: jsonld, SLUG: p.slug,
       CATEGORY: esc(p.cat.name), CAT_SLUG: p.cat.slug, NAV_DESKTOP: navDesktop('../', p.cat.slug), NAV_MOBILE: navMobile('../', p.cat.slug),
-      BODY: renderBody(p), SEARCH: searchSnippet(posts, '../'),
-      TAGS: ['#' + p.cat.name.replace(/\//g, ''), '#에디터추천', '#큐레이션'].map(t => `<span class="px-2.5 py-1 bg-surface rounded text-xs text-ink-secondary border border-border-subtle hover:border-ink-muted cursor-pointer transition-colors">${esc(t)}</span>`).join(''),
+      BODY: renderBody(p), DATES:dates(p), RELATED:relatedRecords(p,posts), SEARCH: searchSnippet(posts, '../'),
+      TAGS: ['#' + p.cat.name.replace(/\//g, ''), '#에디터추천', '#큐레이션'].map(t => `<span class="px-2.5 py-1 bg-surface rounded text-xs text-ink-secondary border border-border-subtle">${esc(t)}</span>`).join(''),
       PREV_NEXT: prevNext(posts, i, '../'),
     }, 'post:' + p.slug);
-    fs.writeFileSync(path.join(ROOT, 'posts', p.slug + '.html'), html, 'utf8');
+    fs.writeFileSync(path.join(OUTPUT, 'posts', p.slug + '.html'), html, 'utf8');
   });
 
   // 2) 카테고리 페이지
-  emptyDir(path.join(ROOT, 'category'));
+
   for (const c of CATEGORIES) {
     const list = posts.filter(p => p.cat === c);
     const html = fill(T.category, {
@@ -274,22 +283,44 @@ function emptyDir(dir) {
       CAT_EN: c.en, COUNT: String(list.length), NAV_DESKTOP: navDesktop('../', c.slug), NAV_MOBILE: navMobile('../', c.slug),
       CARDS: list.length ? list.map(categoryCard).join('\n') : EMPTY(''), SEARCH: searchSnippet(posts, '../'),
     }, 'category:' + c.slug);
-    fs.writeFileSync(path.join(ROOT, 'category', c.slug + '.html'), html, 'utf8');
+    fs.writeFileSync(path.join(OUTPUT, 'category', c.slug + '.html'), html, 'utf8');
   }
 
   // 3) 메인
   const map = { ROOT: '', SITE_URL, CANONICAL: SITE_URL + '/', SEARCH: searchSnippet(posts, '') };
   for (const c of CATEGORIES) {
-    // 시트에 날짜 컬럼이 없어 '아래 행 = 최신'으로 간주, 메인에서만 최신순(왼쪽부터)으로 정렬
+    // 원래의 시트 행 역순을 유지합니다. 작성일을 추정하지 않습니다.
     const list = posts.filter(p => p.cat === c).reverse();
     map['CARDS:' + c.slug] = list.length ? list.map(indexCard).join('\n') : EMPTY('col-span-full');
   }
-  fs.writeFileSync(path.join(ROOT, 'index.html'), fill(T.index, map, 'index'), 'utf8');
+  fs.writeFileSync(path.join(OUTPUT, 'index.html'), fill(T.index, map, 'index'), 'utf8');
 
   // 4) SEO 파일
   generateSitemap(posts);
   generateRss(posts);
   generateRobots();
 
-  console.log(`[done] posts/ ${posts.length}개, category/ ${CATEGORIES.length}개, index.html 생성 완료`);
-})().catch(e => { console.error(e); process.exit(1); });
+  for(const file of ['search.js','site.js','site.css'])fs.copyFileSync(path.join(ROOT,'scripts/client',file),path.join(OUTPUT,'assets',file));
+  const search=posts.map(p=>({t:p.title,c:p.cat.name,u:'posts/'+p.slug+'.html',k:(p.title+' '+p.cat.name+' '+p.productName+' '+p.intent+' '+stripTags(p.body)).toLowerCase()}));
+  fs.writeFileSync(path.join(OUTPUT,'assets/search-index.json'),JSON.stringify(search),'utf8');
+  const result=validateOutput(OUTPUT,posts,SITE_URL);
+  console.log('[validate] '+JSON.stringify(result));
+  if(options.failBeforeCommit)throw new Error('검증용 실패: 기존 산출물 교체 전 중단');
+  commitOutput(OUTPUT,csv,posts.history);
+  console.log('[done] 게시글 '+posts.length+'개 생성·검증 완료');
+  return {...result,metadataHistoryEntries:Object.keys(posts.history.posts).length};
+  } finally { if(OUTPUT&&fs.existsSync(OUTPUT))safeRemove(OUTPUT); }
+}
+
+module.exports={build};
+if(require.main===module){
+  const args=process.argv.slice(2);
+  const inputIndex=args.indexOf('--input');
+  const rootIndex=args.indexOf('--root');
+  if((inputIndex>=0&&!args[inputIndex+1])||(rootIndex>=0&&!args[rootIndex+1])){console.error('[build failed] --input/--root 경로가 필요합니다.');process.exitCode=1;}
+  else build({root:rootIndex>=0?args[rootIndex+1]:undefined,input:inputIndex>=0?args[inputIndex+1]:undefined,offline:args.includes('--offline'),failBeforeCommit:args.includes('--fail-before-commit')}).catch(error=>{
+    console.error('[build failed] '+error.message);
+    console.error('기존 산출물과 검증된 캐시는 교체하지 않았습니다. 원본 데이터를 확인하세요.');
+    process.exitCode=1;
+  });
+}

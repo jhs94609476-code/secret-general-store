@@ -3,3 +3,7 @@ node_modules/
 1440px_1/
 1440px_2/
 1440px_3/
+
+.build-stage-*/
+.build-previous-*/
+.build-test-*/

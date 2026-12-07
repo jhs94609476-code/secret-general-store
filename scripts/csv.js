@@ -15,6 +15,7 @@ function parseCSV(s) {
       r.push(f); f = ''; rows.push(r); r = [];
     } else f += c;
   }
+  if (q) throw new Error('CSV 따옴표가 닫히지 않았습니다.');
   if (f !== '' || r.length) { r.push(f); rows.push(r); }
   return rows.filter(x => x.some(v => v.trim() !== ''));
 }
