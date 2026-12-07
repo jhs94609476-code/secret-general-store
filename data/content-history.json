@@ -25,8 +25,8 @@
       }
     },
     "neutrogena-cica-emulsion-body-lotion-fragrance-free": {
-      "coreHash": "560ba83f06e5e959c80f0af5474e3879ab73a876dcd772c5ebdc14bfa9eb6adf",
-      "title": "뉴트로지나 시카 에멀젼 무향 바디로션: 특징과 구매 전 확인사항",
+      "coreHash": "6f3c8183ef6df835416c5a0e43d2385e591ec7635151f4add4d90adda1efbe4e",
+      "title": "뉴트로지나 시카에멀젼 무향 바디로션 성분 메커니즘 및 실구매 데이터 심층 분석",
       "sheet": {
         "메타설명": "뉴트로지나 시카 에멀젼 무향 바디로션: 보습 제형, 성분과 사용 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -37,7 +37,14 @@
         "제품명": "뉴트로지나 시카 에멀젼 무향 바디로션"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.232Z",
+          "beforeHash": "560ba83f06e5e959c80f0af5474e3879ab73a876dcd772c5ebdc14bfa9eb6adf",
+          "afterHash": "6f3c8183ef6df835416c5a0e43d2385e591ec7635151f4add4d90adda1efbe4e"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "뉴트로지나 시카 에멀젼 무향 바디로션: 보습 제형, 성분과 사용 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -50,8 +57,8 @@
       }
     },
     "minix-the-flender-pro-mnfd-120g": {
-      "coreHash": "323e8adedba3b033ed682cde893ba79461907dce5a226cf68f14487444419675",
-      "title": "미닉스 더 플렌더 PRO MNFD-120G: 특징과 구매 전 확인사항",
+      "coreHash": "0c0da4f38ec0caf3e6f634be174699f35dacd8619a5918a1f24390422d6acf2f",
+      "title": "미닉스 음식물 처리기 더플렌더 PRO(MNFD-120G) 심층 분석: 스펙 메커니즘과 실구매 빅데이터로 본 명암",
       "sheet": {
         "메타설명": "미닉스 더 플렌더 PRO MNFD-120G: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -62,7 +69,14 @@
         "제품명": "미닉스 더 플렌더 PRO MNFD-120G"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "323e8adedba3b033ed682cde893ba79461907dce5a226cf68f14487444419675",
+          "afterHash": "0c0da4f38ec0caf3e6f634be174699f35dacd8619a5918a1f24390422d6acf2f"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "미닉스 더 플렌더 PRO MNFD-120G: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -73,8 +87,8 @@
       }
     },
     "samsung-32-inch-uhd-4k-monitor-s32d701-white": {
-      "coreHash": "56fa8edf66880668968a6aa68cc4d94ddf23e70814c9b219fa8e58f13c30ba25",
-      "title": "삼성 32형 UHD 모니터 S32D701 화이트: 특징과 구매 전 확인사항",
+      "coreHash": "3ae51c8e7968506b9b95b85661d9c477fd441605e69d463a3a2b77c6539c08f9",
+      "title": "삼성 32인치 4K UHD S32D701 화이트 모니터 스펙 메커니즘과 실구매 데이터 기반 장단점 검증",
       "sheet": {
         "메타설명": "삼성 32형 UHD 모니터 S32D701 화이트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -85,7 +99,14 @@
         "제품명": "삼성 32형 UHD 모니터 S32D701 화이트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "56fa8edf66880668968a6aa68cc4d94ddf23e70814c9b219fa8e58f13c30ba25",
+          "afterHash": "3ae51c8e7968506b9b95b85661d9c477fd441605e69d463a3a2b77c6539c08f9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "삼성 32형 UHD 모니터 S32D701 화이트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -96,8 +117,8 @@
       }
     },
     "samsung-sm-m1300q-wireless-vertical-mouse-analysis": {
-      "coreHash": "e262bc06f5dc6f839b12b392446ded34568c7aaeaa559c5043f291c5ca2ba454",
-      "title": "삼성 버티컬 무선 마우스 SM-M1300Q: 특징과 구매 전 확인사항",
+      "coreHash": "e6c7a1219b8d7913dae7cf18e926b44db935c472ef269537d89fca4c831aadc5",
+      "title": "삼성전자 SM-M1300Q 무선 버티컬마우스 인체공학 메커니즘 및 실구매자 빅데이터",
       "sheet": {
         "메타설명": "삼성 버티컬 무선 마우스 SM-M1300Q: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -108,7 +129,14 @@
         "제품명": "삼성 버티컬 무선 마우스 SM-M1300Q"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "e262bc06f5dc6f839b12b392446ded34568c7aaeaa559c5043f291c5ca2ba454",
+          "afterHash": "e6c7a1219b8d7913dae7cf18e926b44db935c472ef269537d89fca4c831aadc5"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "삼성 버티컬 무선 마우스 SM-M1300Q: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -122,8 +150,8 @@
       }
     },
     "scandiamoss-ionantha-diy-plant-kit-analysis": {
-      "coreHash": "d1a2ac7d707c34036cbd1dbeac76501c4ca9433e140ce633f7f6aba72f3c3c12",
-      "title": "스칸디아모스·이오난사 DIY 식물 키트: 특징과 구매 전 확인사항",
+      "coreHash": "a9c16851a44f6e610cf92ddd7c92850df5698c950f6e6736f7e5a36b6f4a699a",
+      "title": "스칸디아모스와 이오난사 DIY 키트 데이터 분석: 보존 이끼의 기능적 메커니즘과 실구매 관리 리포트",
       "sheet": {
         "메타설명": "스칸디아모스·이오난사 DIY 식물 키트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -134,7 +162,14 @@
         "제품명": "스칸디아모스·이오난사 DIY 식물 키트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "d1a2ac7d707c34036cbd1dbeac76501c4ca9433e140ce633f7f6aba72f3c3c12",
+          "afterHash": "a9c16851a44f6e610cf92ddd7c92850df5698c950f6e6736f7e5a36b6f4a699a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스칸디아모스·이오난사 DIY 식물 키트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -145,8 +180,8 @@
       }
     },
     "skinceuticals-hydrating-b5-serum-15ml": {
-      "coreHash": "1d1af2ee04679568a3dce595f89eff386ec89cfc92341bc71a3363281980d427",
-      "title": "스킨수티컬즈 하이드레이팅 B5 세럼 15ml: 특징과 구매 전 확인사항",
+      "coreHash": "0eb63e49ccc6f64cba453d157ee55f898dbe59b8161105d9003db71347ac6be9",
+      "title": "스킨수티컬즈 하이드레이팅 B5 물광보습세럼 15ml 성분 메커니즘과 실구매 데이터 심층 분석",
       "sheet": {
         "메타설명": "스킨수티컬즈 하이드레이팅 B5 세럼 15ml: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -157,7 +192,14 @@
         "제품명": "스킨수티컬즈 하이드레이팅 B5 세럼 15ml"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "1d1af2ee04679568a3dce595f89eff386ec89cfc92341bc71a3363281980d427",
+          "afterHash": "0eb63e49ccc6f64cba453d157ee55f898dbe59b8161105d9003db71347ac6be9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스킨수티컬즈 하이드레이팅 B5 세럼 15ml: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -171,8 +213,8 @@
       }
     },
     "skinceuticals-ptiox-wrinkle-straightening-serum": {
-      "coreHash": "fb839df66448361e11de502e99869fb084ddd7e43cdaa0f6dbe3e358078a54eb",
-      "title": "스킨수티컬즈 피티옥스 세럼: 특징과 구매 전 확인사항",
+      "coreHash": "c4cf2bdda3c0db68d12774c0b8c95aca8787e30d869f6a4af39f2cb081378a8d",
+      "title": "스킨수티컬즈 피티옥스 링클 스트레이트닝 세럼 뉴로펩타이드 메커니즘",
       "sheet": {
         "메타설명": "스킨수티컬즈 피티옥스 세럼: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -183,7 +225,14 @@
         "제품명": "스킨수티컬즈 피티옥스 세럼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "fb839df66448361e11de502e99869fb084ddd7e43cdaa0f6dbe3e358078a54eb",
+          "afterHash": "c4cf2bdda3c0db68d12774c0b8c95aca8787e30d869f6a4af39f2cb081378a8d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스킨수티컬즈 피티옥스 세럼: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -197,8 +246,8 @@
       }
     },
     "skinceuticals-phyto-corrective-serum-analysis": {
-      "coreHash": "925a2b762ba8dcdf721d8f2573749b2ba73304ccd6ab702486c251f653675c03",
-      "title": "스킨수티컬즈 피토 코렉티브 세럼: 특징과 구매 전 확인사항",
+      "coreHash": "aa0a3682c68d4260a90728d3f33a91c90dc3a8f892e61eb06bbe9a87df84ee7a",
+      "title": "스킨수티컬즈 피토 코렉티브 쿨링진정 세럼 30ml 성분 메커니즘 및 실구매자 데이터 심층 분석",
       "sheet": {
         "메타설명": "스킨수티컬즈 피토 코렉티브 세럼: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -209,7 +258,14 @@
         "제품명": "스킨수티컬즈 피토 코렉티브 세럼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.233Z",
+          "beforeHash": "925a2b762ba8dcdf721d8f2573749b2ba73304ccd6ab702486c251f653675c03",
+          "afterHash": "aa0a3682c68d4260a90728d3f33a91c90dc3a8f892e61eb06bbe9a87df84ee7a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스킨수티컬즈 피토 코렉티브 세럼: 성분, 제형과 사용 시 주의점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -223,8 +279,8 @@
       }
     },
     "skinceuticals-triple-lipid-restore-2-4-2": {
-      "coreHash": "abdf320e2b0e77618be628e6257fd71bdb037ef405824f9b741bc3290ce6cc1b",
-      "title": "스킨수티컬즈 트리플 리피드 2:4:2 크림",
+      "coreHash": "fb2a66760d2d335c715c20a1427d97ec91b88b336ef402671d0e929f3d68926a",
+      "title": "스킨수티컬즈 트리플 리피드 2:4:2 피부장벽 크림 분석: 지질 복원 메커니즘과 실구매 빅데이터 평가",
       "sheet": {
         "메타설명": "스킨수티컬즈 트리플 리피드 2: 보습 제형, 성분과 사용 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -235,7 +291,14 @@
         "제품명": "스킨수티컬즈 트리플 리피드 2"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "abdf320e2b0e77618be628e6257fd71bdb037ef405824f9b741bc3290ce6cc1b",
+          "afterHash": "fb2a66760d2d335c715c20a1427d97ec91b88b336ef402671d0e929f3d68926a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스킨수티컬즈 트리플 리피드 2: 보습 제형, 성분과 사용 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -248,8 +311,8 @@
       }
     },
     "samsung-galaxy-tab-s12-ultra-wifi-256gb-gray-sm-x940-analysis": {
-      "coreHash": "7dd68242231b611de38e26ea0e08a5438f8862945eb7737830e94608a7ad6a23",
-      "title": "삼성 갤럭시 탭 S12 울트라 Wi-Fi 256GB SM-X940: 특징과 구매 전 확인사항",
+      "coreHash": "60fb3cf0ef34e76b461eb4c3931b097ad5ed2cc05a7a60e9f625c68a2d28f2a8",
+      "title": "삼성전자 갤럭시탭 S12 울트라 WiFi 256GB 그레이(SM-X940) 분석: 대화면 디스플레이와 온디바이스 AI의 구조적 효용성 및 실사용 한계",
       "sheet": {
         "메타설명": "삼성 갤럭시 탭 S12 울트라 Wi-Fi 256GB SM-X940: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -260,7 +323,14 @@
         "제품명": "삼성 갤럭시 탭 S12 울트라 Wi-Fi 256GB SM-X940"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "7dd68242231b611de38e26ea0e08a5438f8862945eb7737830e94608a7ad6a23",
+          "afterHash": "60fb3cf0ef34e76b461eb4c3931b097ad5ed2cc05a7a60e9f625c68a2d28f2a8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "삼성 갤럭시 탭 S12 울트라 Wi-Fi 256GB SM-X940: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -271,8 +341,8 @@
       }
     },
     "blackmores-omega-3-mini-rtg-fish-oil-review": {
-      "coreHash": "ad87736f7d8b5d4ed303577a74fa9daf949e2caccdd8bb11a42878842c2f8896",
-      "title": "블랙모어스 오메가3 미니 캡슐: 특징과 구매 전 확인사항",
+      "coreHash": "2fe8df32f27b7e5c880305ce77d49c0a9e5750d9e9a0b028915bd5d8c954dffd",
+      "title": "블랙모어스 알티지 오메가3 미니 심층 분석: 생체이용률 메커니즘과 실구매자 복약 순응도 데이터 아카이브",
       "sheet": {
         "메타설명": "블랙모어스 오메가3 미니 캡슐: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -283,7 +353,14 @@
         "제품명": "블랙모어스 오메가3 미니 캡슐"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "ad87736f7d8b5d4ed303577a74fa9daf949e2caccdd8bb11a42878842c2f8896",
+          "afterHash": "2fe8df32f27b7e5c880305ce77d49c0a9e5750d9e9a0b028915bd5d8c954dffd"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "블랙모어스 오메가3 미니 캡슐: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -294,8 +371,8 @@
       }
     },
     "sleep-and-sleep-iu-deep-sleep-pillow": {
-      "coreHash": "b534242f61bcf1a5884402dde38b3756254673e6cb406ce2c664ffa85f437ab3",
-      "title": "슬립앤슬립 아이유 깊은잠 베개: 특징과 구매 전 확인사항",
+      "coreHash": "8b5c8361c4b26fd2f2a10ee50056fd8ad0b2ddb95000197ae1c4a2875a9265fa",
+      "title": "슬립앤슬립 아이유 깊은잠 베개 체압 분산 메커니즘",
       "sheet": {
         "메타설명": "슬립앤슬립 아이유 깊은잠 베개: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -306,7 +383,14 @@
         "제품명": "슬립앤슬립 아이유 깊은잠 베개"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "b534242f61bcf1a5884402dde38b3756254673e6cb406ce2c664ffa85f437ab3",
+          "afterHash": "8b5c8361c4b26fd2f2a10ee50056fd8ad0b2ddb95000197ae1c4a2875a9265fa"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "슬립앤슬립 아이유 깊은잠 베개: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -317,8 +401,8 @@
       }
     },
     "oyjoy-protein-bar-gluten-free-review": {
-      "coreHash": "01fe9d1d032f4c8a24f245b8b0e8eac1c9cc3403ac5e1765949ab11e8e01579c",
-      "title": "소이조이 단백질바: 특징과 구매 전 확인사항",
+      "coreHash": "48846d7dba28c6dd661444bbb222a565aa5a4c66f389e15d93f1e5ccd704fbca",
+      "title": "소이조이 단백질바 고단백질 고식이섬유 글루텐프리 밀가루 0g 대두의 담백함",
       "sheet": {
         "메타설명": "소이조이 단백질바: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -329,7 +413,14 @@
         "제품명": "소이조이 단백질바"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "01fe9d1d032f4c8a24f245b8b0e8eac1c9cc3403ac5e1765949ab11e8e01579c",
+          "afterHash": "48846d7dba28c6dd661444bbb222a565aa5a4c66f389e15d93f1e5ccd704fbca"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "소이조이 단백질바: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -340,8 +431,8 @@
       }
     },
     "royal-canin-gastrointestinal-low-fat-small-dog-review": {
-      "coreHash": "f3aad6b49eb410bbe73c8c11b052fb0e0fa439116a07f0a1911b58c2a45d0d86",
-      "title": "로얄캐닌 독 가스트로인테스티널 로우팻 스몰독: 급여 전 확인할 점",
+      "coreHash": "e39a99d4d3df5f1e5b746cc5d5c3bc3b13ac8b2ce34cc5aa82c650d4ecfc2b47",
+      "title": "로얄캐닌 가스트로 인테스티널 로우팻 스몰독 췌장염 앓는 소형견을 위한 구원투수",
       "sheet": {
         "메타설명": "로얄캐닌 독 가스트로인테스티널 로우팻 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -352,7 +443,14 @@
         "제품명": "로얄캐닌 독 가스트로인테스티널 로우팻 스몰독"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "f3aad6b49eb410bbe73c8c11b052fb0e0fa439116a07f0a1911b58c2a45d0d86",
+          "afterHash": "e39a99d4d3df5f1e5b746cc5d5c3bc3b13ac8b2ce34cc5aa82c650d4ecfc2b47"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 가스트로인테스티널 로우팻 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -365,8 +463,8 @@
       }
     },
     "royal-canin-hypoallergenic-small-dog-review": {
-      "coreHash": "e5c7bcca019661090e1419239de03cb3a3911c400833800496d6e1c20b370063",
-      "title": "로얄캐닌 독 하이포알러제닉 스몰독: 급여 전 확인할 점",
+      "coreHash": "a49293109251df574ada317010f298c3119d1f1229e38dc6d7e6703295d47979",
+      "title": "로얄캐닌 하이포알러제닉 스몰독 소형견 가수분해 알러지 처방 사료 식이알러지관리",
       "sheet": {
         "메타설명": "로얄캐닌 독 하이포알러제닉 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -377,7 +475,14 @@
         "제품명": "로얄캐닌 독 하이포알러제닉 스몰독"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "e5c7bcca019661090e1419239de03cb3a3911c400833800496d6e1c20b370063",
+          "afterHash": "a49293109251df574ada317010f298c3119d1f1229e38dc6d7e6703295d47979"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 하이포알러제닉 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -391,8 +496,8 @@
       }
     },
     "royal-canin-cat-renal-chicken-pouch-honest-review": {
-      "coreHash": "9331ad84f7cf1a0577b067250b5e954292b170ae90506d8bd5a789dc735c02b6",
-      "title": "로얄캐닌 캣 레날 치킨 파우치: 급여 전 확인할 점",
+      "coreHash": "f2497b4edb4c9288a4c8d38cf02faf2343f186e23a8e8cf270f4d389cb483875",
+      "title": "로얄캐닌 캣 레날 치킨 파우치 고양이 반려묘 습식 처방 사료 신장질환관리, 신부전 집사들의 눈물겨운 정착템이자 현실적인 고민까지",
       "sheet": {
         "메타설명": "로얄캐닌 캣 레날 치킨 파우치: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -403,7 +508,14 @@
         "제품명": "로얄캐닌 캣 레날 치킨 파우치"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "9331ad84f7cf1a0577b067250b5e954292b170ae90506d8bd5a789dc735c02b6",
+          "afterHash": "f2497b4edb4c9288a4c8d38cf02faf2343f186e23a8e8cf270f4d389cb483875"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 레날 치킨 파우치: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -416,8 +528,8 @@
       }
     },
     "royal-canin-cardiac-dog-food-review": {
-      "coreHash": "288c6450b5d582620ab8d934094b108d7ae4cfe9037edb9347f755378adeafb9",
-      "title": "로얄캐닌 독 카디악: 급여 전 확인할 점",
+      "coreHash": "8d614fbd35944cf383b7e346e2e7086ac6964b202f0c6cda9980bf5053104db4",
+      "title": "로얄캐닌 독 카디악 심질환 심장병 강아지 처방 사료, 기호성과 심장 케어 사이 실구매자가 밝힌 리얼 후기와 급여 가이드",
       "sheet": {
         "메타설명": "로얄캐닌 독 카디악: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -428,7 +540,14 @@
         "제품명": "로얄캐닌 독 카디악"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "288c6450b5d582620ab8d934094b108d7ae4cfe9037edb9347f755378adeafb9",
+          "afterHash": "8d614fbd35944cf383b7e346e2e7086ac6964b202f0c6cda9980bf5053104db4"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 카디악: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -442,8 +561,8 @@
       }
     },
     "royal-canin-dog-glycobalance-small-dog-review": {
-      "coreHash": "c14020ab6e339d59b29619bd7ef60bb4d4b27a88bba774a191b514c44f2e8dd1",
-      "title": "로얄캐닌 독 글리코밸런스 스몰독: 급여 전 확인할 점",
+      "coreHash": "48b1d061f06ed52898f46c643e4f5554ab4768aae472402ec7dff85968ffa967",
+      "title": "로얄캐닌 독 글리코밸런스 강아지 당뇨 혈당 관리 처방 사료 스몰독, 식후 혈당 스파이크 잡는 기호성과 소형견 맞춤 알갱이의 실체",
       "sheet": {
         "메타설명": "로얄캐닌 독 글리코밸런스 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -454,7 +573,14 @@
         "제품명": "로얄캐닌 독 글리코밸런스 스몰독"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.234Z",
+          "beforeHash": "c14020ab6e339d59b29619bd7ef60bb4d4b27a88bba774a191b514c44f2e8dd1",
+          "afterHash": "48b1d061f06ed52898f46c643e4f5554ab4768aae472402ec7dff85968ffa967"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 글리코밸런스 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -468,8 +594,8 @@
       }
     },
     "royal-canin-cat-urinary-so-review": {
-      "coreHash": "1defd3e8a33904dcb78cbad731bcf3d443a686f4ef9cdaf261d50cf1b9458075",
-      "title": "로얄캐닌 캣 유리너리 S/O: 급여 전 확인할 점",
+      "coreHash": "35d923e7b82ccedc0e792b8bfc4ce978724989db8d97f2fd42c10b4f584aee7b",
+      "title": "로얄캐닌 캣 유리너리 S/O 결석 관리, 핏빛 감자로 밤잠 설치던 집사들이 결국 이 사료에 정착하는 이유",
       "sheet": {
         "메타설명": "로얄캐닌 캣 유리너리 S/O: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -480,7 +606,14 @@
         "제품명": "로얄캐닌 캣 유리너리 S/O"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "1defd3e8a33904dcb78cbad731bcf3d443a686f4ef9cdaf261d50cf1b9458075",
+          "afterHash": "35d923e7b82ccedc0e792b8bfc4ce978724989db8d97f2fd42c10b4f584aee7b"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 유리너리 S/O: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -493,8 +626,8 @@
       }
     },
     "royal-canin-gastro-intestinal-low-fat-can-curation": {
-      "coreHash": "5dab777503284f969367e6788ca1437c56b023ccd02dc6c9ae41bb9d97857e2b",
-      "title": "로얄캐닌 독 가스트로인테스티널 로우팻 캔: 급여 전 확인할 점",
+      "coreHash": "43c93d289306a21758ee0c05554865e278f36f57a3b22aabdf620f8230c2023d",
+      "title": "로얄캐닌 독 가스트로 인테스티널 로우팻 캔, 췌장염과 잦은 설사로 무너진 장 건강을 되살리기",
       "sheet": {
         "메타설명": "로얄캐닌 독 가스트로인테스티널 로우팻 캔: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -505,7 +638,14 @@
         "제품명": "로얄캐닌 독 가스트로인테스티널 로우팻 캔"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "5dab777503284f969367e6788ca1437c56b023ccd02dc6c9ae41bb9d97857e2b",
+          "afterHash": "43c93d289306a21758ee0c05554865e278f36f57a3b22aabdf620f8230c2023d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 가스트로인테스티널 로우팻 캔: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -518,8 +658,8 @@
       }
     },
     "royal-canin-cat-gastrointestinal-review": {
-      "coreHash": "d8b467a3672febb63b40c266fb37b50464d73d06193fe62c2b54ac9abff3ec6c",
-      "title": "로얄캐닌 캣 가스트로인테스티널: 급여 전 확인할 점",
+      "coreHash": "39a51bab0d08d5cddef1a4b1ade18d7e2483bc039fd5960c90872afb24225290",
+      "title": "로얄캐닌 캣 가스트로 인테스티널 설사와 구토 잡는 기적의 처방식",
       "sheet": {
         "메타설명": "로얄캐닌 캣 가스트로인테스티널: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -530,7 +670,14 @@
         "제품명": "로얄캐닌 캣 가스트로인테스티널"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "d8b467a3672febb63b40c266fb37b50464d73d06193fe62c2b54ac9abff3ec6c",
+          "afterHash": "39a51bab0d08d5cddef1a4b1ade18d7e2483bc039fd5960c90872afb24225290"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 가스트로인테스티널: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -541,8 +688,8 @@
       }
     },
     "royal-canin-dog-satiety-weight-management-review": {
-      "coreHash": "8fb9d3db38fd5e7d2652f7a1d53ecd2d2498153bf40615c57a84a14364c5b557",
-      "title": "로얄캐닌 독 세타이어티 웨이트 매니지먼트: 급여 전 확인할 점",
+      "coreHash": "8f58884751943c384c3d513f2c67586b26e455ae66fc168487a283bc3b056c19",
+      "title": "로얄캐닌 독 세타이어티, 굶주림에 지친 반려견과 다이어트 전쟁을 끝내줄 처방식의 명과 암",
       "sheet": {
         "메타설명": "로얄캐닌 독 세타이어티 웨이트 매니지먼트: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -553,7 +700,14 @@
         "제품명": "로얄캐닌 독 세타이어티 웨이트 매니지먼트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "8fb9d3db38fd5e7d2652f7a1d53ecd2d2498153bf40615c57a84a14364c5b557",
+          "afterHash": "8f58884751943c384c3d513f2c67586b26e455ae66fc168487a283bc3b056c19"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 세타이어티 웨이트 매니지먼트: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -567,8 +721,8 @@
       }
     },
     "royal-canin-cat-neutered-satiety-balance-review": {
-      "coreHash": "013bb41cc7d6a0db4afb246e56ff25caa65c6812093575e21b228d39938a5f21",
-      "title": "로얄캐닌 캣 뉴터드 세타이어티 밸런스: 급여 전 확인할 점",
+      "coreHash": "7c45f5c759895bf4e80387c6d99ab1bc55188f5684ccace94fd3523e9970e2c3",
+      "title": "로얄캐닌 캣 뉴터드 세타이어티 밸런스, 중성화 후 불어나는 뱃살과 끊임없는 간식 조르기를 잠재운 상품",
       "sheet": {
         "메타설명": "로얄캐닌 캣 뉴터드 세타이어티 밸런스: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -579,7 +733,14 @@
         "제품명": "로얄캐닌 캣 뉴터드 세타이어티 밸런스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "013bb41cc7d6a0db4afb246e56ff25caa65c6812093575e21b228d39938a5f21",
+          "afterHash": "7c45f5c759895bf4e80387c6d99ab1bc55188f5684ccace94fd3523e9970e2c3"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 뉴터드 세타이어티 밸런스: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -592,8 +753,8 @@
       }
     },
     "royal-canin-recovery-can-dog-cat-wet-food-review": {
-      "coreHash": "2ba1a23cb3ba78ee9f9c57802cd8a92ec20e58098358f483a3d7ad9b64460aa0",
-      "title": "로얄캐닌 리커버리 캔: 급여 전 확인할 점",
+      "coreHash": "863e5d5f81d5e469ca70ab63523997d9271e8eb22b3d7662bc3ffdfa5a2926cc",
+      "title": "로얄캐닌 리커버리 캔 강아지 고양이 공용 습식 처방 사료, 기력 잃은 아이를 일으켜 세우는 극강의 기호성과 피딩 텍스처",
       "sheet": {
         "메타설명": "로얄캐닌 리커버리 캔: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -604,7 +765,14 @@
         "제품명": "로얄캐닌 리커버리 캔"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "2ba1a23cb3ba78ee9f9c57802cd8a92ec20e58098358f483a3d7ad9b64460aa0",
+          "afterHash": "863e5d5f81d5e469ca70ab63523997d9271e8eb22b3d7662bc3ffdfa5a2926cc"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 리커버리 캔: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -615,8 +783,8 @@
       }
     },
     "royal-canin-maltese-adult-honest-review": {
-      "coreHash": "d3f10a95e540a42dec5d82fe712bb1aed34b15855a93e98558806ec394f9cbbb",
-      "title": "로얄캐닌 말티즈 어덜트: 급여 전 확인할 점",
+      "coreHash": "2ac994730406daf43c7fe86b6a895f472436ff29aaa069d252215c2dcfa09fda",
+      "title": "로얄캐닌 독 말티즈 어덜트, 까다로운 입맛과 새하얀 피모를 위한 구원투수일까?",
       "sheet": {
         "메타설명": "로얄캐닌 말티즈 어덜트: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -627,7 +795,14 @@
         "제품명": "로얄캐닌 말티즈 어덜트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "d3f10a95e540a42dec5d82fe712bb1aed34b15855a93e98558806ec394f9cbbb",
+          "afterHash": "2ac994730406daf43c7fe86b6a895f472436ff29aaa069d252215c2dcfa09fda"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 말티즈 어덜트: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -641,8 +816,8 @@
       }
     },
     "royal-canin-cat-persian-kitten-honest-curation": {
-      "coreHash": "30af76ffad4161e659e5827f76805bd1947528c7eb63305b406b563a4f5d2b06",
-      "title": "로얄캐닌 캣 페르시안 키튼: 급여 전 확인할 점",
+      "coreHash": "b9bf6dd9c8fce9e859aecaa83e98b787d79ae2d6afca0a6d45159004cec41852",
+      "title": "로얄캐닌 캣 페르시안 키튼, 단두종 묘의 구조적 고민을 해결한 맞춤 키블과 윤기 나는 피모",
       "sheet": {
         "메타설명": "로얄캐닌 캣 페르시안 키튼: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -653,7 +828,14 @@
         "제품명": "로얄캐닌 캣 페르시안 키튼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "30af76ffad4161e659e5827f76805bd1947528c7eb63305b406b563a4f5d2b06",
+          "afterHash": "b9bf6dd9c8fce9e859aecaa83e98b787d79ae2d6afca0a6d45159004cec41852"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 페르시안 키튼: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -667,8 +849,8 @@
       }
     },
     "royal-canin-renal-special-feline-review-guide": {
-      "coreHash": "303b03b8005d919948e540b3fbb1a1a647499f5f8b3ad56175c36a8016a2373a",
-      "title": "로얄캐닌 캣 레날 스페셜: 급여 전 확인할 점",
+      "coreHash": "066b28f3a22828d7450cabd26ab3034813c0f5793fd9e1d1dafb11628b31ad04",
+      "title": "로얄캐닌 캣 레날 스페셜 입맛 잃은 신부전 고양이를 위한 기호성의 기적과 집사가 알아야 할 현실적 한계",
       "sheet": {
         "메타설명": "로얄캐닌 캣 레날 스페셜: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -679,7 +861,14 @@
         "제품명": "로얄캐닌 캣 레날 스페셜"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "303b03b8005d919948e540b3fbb1a1a647499f5f8b3ad56175c36a8016a2373a",
+          "afterHash": "066b28f3a22828d7450cabd26ab3034813c0f5793fd9e1d1dafb11628b31ad04"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 레날 스페셜: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -692,8 +881,8 @@
       }
     },
     "royal-canin-cat-hepatic-curation-review": {
-      "coreHash": "4fb634589aa98ef06eb0cd1f1ae9ab9a7d19be4591f386eab1d0e2aa5339b352",
-      "title": "로얄캐닌 캣 헤파틱: 급여 전 확인할 점",
+      "coreHash": "21346fcd9823ee0f6c421b750b5901f819585d47a2a4b69f45cea4002edda76e",
+      "title": "로얄캐닌 캣 헤파틱 검증한 기호성과 간수치 케어",
       "sheet": {
         "메타설명": "로얄캐닌 캣 헤파틱: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -704,7 +893,14 @@
         "제품명": "로얄캐닌 캣 헤파틱"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "4fb634589aa98ef06eb0cd1f1ae9ab9a7d19be4591f386eab1d0e2aa5339b352",
+          "afterHash": "21346fcd9823ee0f6c421b750b5901f819585d47a2a4b69f45cea4002edda76e"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 헤파틱: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -718,8 +914,8 @@
       }
     },
     "royal-canin-urinary-so-small-dog-curation-review": {
-      "coreHash": "0cd92ac1f41d59457db489463f2defff88c344f3d7843cdb70df17f04a2a4c03",
-      "title": "로얄캐닌 독 유리너리 S/O 스몰독: 급여 전 확인할 점",
+      "coreHash": "0551bb9b88add11c81ae0d821839b9df2cdfb32ac804a72ae969a2760aedbafc",
+      "title": "로얄캐닌 독 강아지 유리너리 S/O 결석 관리 + 스몰독 소형견, 재발의 악몽을 끝내줄 구원투수일까?",
       "sheet": {
         "메타설명": "로얄캐닌 독 유리너리 S/O 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -730,7 +926,14 @@
         "제품명": "로얄캐닌 독 유리너리 S/O 스몰독"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.235Z",
+          "beforeHash": "0cd92ac1f41d59457db489463f2defff88c344f3d7843cdb70df17f04a2a4c03",
+          "afterHash": "0551bb9b88add11c81ae0d821839b9df2cdfb32ac804a72ae969a2760aedbafc"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 독 유리너리 S/O 스몰독: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -741,8 +944,8 @@
       }
     },
     "royal-canin-feline-urinary-care-review-and-pros-cons": {
-      "coreHash": "e6d1e42d61872d5857b48114b990d6069fabea1b813a0e929503cbb51049b038",
-      "title": "로얄캐닌 캣 유리너리 케어: 급여 전 확인할 점",
+      "coreHash": "92dd330ac1f868666987e3d14dc3fd49bcc55474f9746b66b75235da23b85545",
+      "title": "로얄캐닌 캣 유리너리, 방광염 겪은 집사들이 결국 이 사료로 돌아오는 진짜 이유와 현실적인 단점",
       "sheet": {
         "메타설명": "로얄캐닌 캣 유리너리 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -753,7 +956,14 @@
         "제품명": "로얄캐닌 캣 유리너리 케어"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "e6d1e42d61872d5857b48114b990d6069fabea1b813a0e929503cbb51049b038",
+          "afterHash": "92dd330ac1f868666987e3d14dc3fd49bcc55474f9746b66b75235da23b85545"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 유리너리 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -766,8 +976,8 @@
       }
     },
     "royal-canin-mother-and-babycat-review-pros-cons": {
-      "coreHash": "212d02e580cb28fe89f96e8848bae0af3cee65b848a016285fa1be0381c7ffbe",
-      "title": "로얄캐닌 마더 앤 베이비캣: 급여 전 확인할 점",
+      "coreHash": "55830739f8caf24b6c058b505df2add198b7bf0976158939ac8919f216a58b79",
+      "title": "로얄캐닌 캣 마더앤 베이비, 집사들이 이유식 첫 단계로 무조건 쟁여두는 이유와 솔직한 아쉬움 정리",
       "sheet": {
         "메타설명": "로얄캐닌 마더 앤 베이비캣: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -778,7 +988,14 @@
         "제품명": "로얄캐닌 마더 앤 베이비캣"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "212d02e580cb28fe89f96e8848bae0af3cee65b848a016285fa1be0381c7ffbe",
+          "afterHash": "55830739f8caf24b6c058b505df2add198b7bf0976158939ac8919f216a58b79"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 마더 앤 베이비캣: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -792,8 +1009,8 @@
       }
     },
     "royal-canin-educ-dog-training-treat-review": {
-      "coreHash": "407d9f65ea455af6887371ab17a6d3b0412a9580a197a9b7fa1f76b5cfa457b3",
-      "title": "로얄캐닌 에듁 Educ 훈련 간식: 급여 전 확인할 점",
+      "coreHash": "a56ca2b4a8c47568e721c5d7c9d9fc0837c5922ad6f779276ec2c6a6962b7dc4",
+      "title": "로얄캐닌 에듁 Educ 저칼로리 훈련간식, 살찔 틈 없는 칭찬 폭탄과 쪼개기 힘든 알갱이 사이의 솔직한 큐레이션",
       "sheet": {
         "메타설명": "로얄캐닌 에듁 Educ 훈련 간식: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -804,7 +1021,14 @@
         "제품명": "로얄캐닌 에듁 Educ 훈련 간식"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "407d9f65ea455af6887371ab17a6d3b0412a9580a197a9b7fa1f76b5cfa457b3",
+          "afterHash": "a56ca2b4a8c47568e721c5d7c9d9fc0837c5922ad6f779276ec2c6a6962b7dc4"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 에듁 Educ 훈련 간식: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -818,8 +1042,8 @@
       }
     },
     "royal-canin-starter-mousse-puppy-review": {
-      "coreHash": "a2bbd19ae86027839bb6b7dba858f54a26661e5fb934fbae08ee4a5c8da04e63",
-      "title": "로얄캐닌 스타터무스 이유기 급여 가이드",
+      "coreHash": "d8d956af5ed89e849c585d85a089933432e0d32e009151dfb99e822232c7511e",
+      "title": "로얄캐닌 이유기 어린강아지 습식사료 스타터무스, 실패 없는 이유식 전환을 이끄는 압도적 기호성",
       "sheet": {
         "메타설명": "로얄캐닌 스타터무스 이유기 급여 가이드: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -830,7 +1054,14 @@
         "제품명": "로얄캐닌 스타터무스 이유기 급여 가이드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "a2bbd19ae86027839bb6b7dba858f54a26661e5fb934fbae08ee4a5c8da04e63",
+          "afterHash": "d8d956af5ed89e849c585d85a089933432e0d32e009151dfb99e822232c7511e"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 스타터무스 이유기 급여 가이드: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -843,8 +1074,8 @@
       }
     },
     "royal-canin-mini-dental-care-honest-review": {
-      "coreHash": "1a6e79a7c96c4cd17ae07048154475154e38fccbedd0c3c202030b0a49517093",
-      "title": "로얄캐닌 미니 덴탈 케어: 급여 전 확인할 점",
+      "coreHash": "832a2749cc81f9888f78cc814b48dcf648365d245778022626305247d9860e19",
+      "title": "로얄캐닌 강아지사료 독 미니 덴탈케어 치석관리, 매일 칫솔질 전쟁 치르는 반려인을 위한",
       "sheet": {
         "메타설명": "로얄캐닌 미니 덴탈 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -855,7 +1086,14 @@
         "제품명": "로얄캐닌 미니 덴탈 케어"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "1a6e79a7c96c4cd17ae07048154475154e38fccbedd0c3c202030b0a49517093",
+          "afterHash": "832a2749cc81f9888f78cc814b48dcf648365d245778022626305247d9860e19"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 미니 덴탈 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -866,8 +1104,8 @@
       }
     },
     "royal-canin-starter-mousse-wet-dog-food-review": {
-      "coreHash": "7ef0ef47d0496a2c814fe4a626263c8c959d79339260364b2a3f307da521e13e",
-      "title": "로얄캐닌 스타터무스와 리커버리 선택 기준",
+      "coreHash": "4e024855d395f3ff7eacdcc27ca5cc064a37e10f82501f2ba903f3b33e9bc468",
+      "title": "로얄캐닌 스타터무스 습식 강아지이유식 회복식, 기호성과 부드러운 제형 뒤에 숨은 현실적인 단점과 실구매자 평가",
       "sheet": {
         "메타설명": "로얄캐닌 스타터무스와 리커버리 선택 기준: 이유기 식이와 회복 목적 식이를 구분하는 기준 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -878,7 +1116,14 @@
         "제품명": "로얄캐닌 스타터무스와 리커버리 선택 기준"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "7ef0ef47d0496a2c814fe4a626263c8c959d79339260364b2a3f307da521e13e",
+          "afterHash": "4e024855d395f3ff7eacdcc27ca5cc064a37e10f82501f2ba903f3b33e9bc468"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 스타터무스와 리커버리 선택 기준: 이유기 식이와 회복 목적 식이를 구분하는 기준 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -891,8 +1136,8 @@
       }
     },
     "royal-canin-sensory-taste-pouch-honest-review": {
-      "coreHash": "b8d559cffab8b8d8894537215c25c0329a279ad77acfbb82810fcdfa42fbf542",
-      "title": "로얄캐닌 캣 센서리 테이스트 파우치: 급여 전 확인할 점",
+      "coreHash": "b39aeec68700fac4fa75e82180b590d41fe665d64424d2e14770037ce73f3ab0",
+      "title": "로얄캐닌 센서리 습식사료 파우치 높은기호성 센서리테이스트(진한고기맛) 밥투정 심한 고양이도 바닥까지 핥게 만드는",
       "sheet": {
         "메타설명": "로얄캐닌 캣 센서리 테이스트 파우치: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -903,7 +1148,14 @@
         "제품명": "로얄캐닌 캣 센서리 테이스트 파우치"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "b8d559cffab8b8d8894537215c25c0329a279ad77acfbb82810fcdfa42fbf542",
+          "afterHash": "b39aeec68700fac4fa75e82180b590d41fe665d64424d2e14770037ce73f3ab0"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 센서리 테이스트 파우치: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -917,8 +1169,8 @@
       }
     },
     "royal-canin-cat-indoor-in-jelly-wet-food-curation-review": {
-      "coreHash": "3be0019b0b65d215b8c989c013113bbe4abebe674690858c52401cba641bc938",
-      "title": "로얄캐닌 캣 인도어 젤리: 급여 전 확인할 점",
+      "coreHash": "b5ff5a6669cc6f5020fa3e9ed3ca416f7420e6a3ccdd7a0a57b1c6fe43b17fe6",
+      "title": "로얄캐닌 캣 인도어 젤리, 입 짧은 집고양이의 음수량과 배변 고민을 단번에 해결해 줄 구원투수일까?",
       "sheet": {
         "메타설명": "로얄캐닌 캣 인도어 젤리: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -929,7 +1181,14 @@
         "제품명": "로얄캐닌 캣 인도어 젤리"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "3be0019b0b65d215b8c989c013113bbe4abebe674690858c52401cba641bc938",
+          "afterHash": "b5ff5a6669cc6f5020fa3e9ed3ca416f7420e6a3ccdd7a0a57b1c6fe43b17fe6"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 인도어 젤리: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -943,8 +1202,8 @@
       }
     },
     "royal-canin-pomeranian-honest-curation-review": {
-      "coreHash": "74410d3ec9ae2c0ae032d6c158d9794d96d991f915debbd84fbe55188e17019d",
-      "title": "로얄캐닌 포메라니안 전용 사료: 급여 전 확인할 점",
+      "coreHash": "dd30876c7e0651e290a94c5d6363013b48ffcc9f88a8456a29ea9ba2f61cd96f",
+      "title": "로얄캐닌 포메 전용사료 입 짧은 편식견도 그릇 비우게 만드는 독보적 기호성과 모질 케어",
       "sheet": {
         "메타설명": "로얄캐닌 포메라니안 전용 사료: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -955,7 +1214,14 @@
         "제품명": "로얄캐닌 포메라니안 전용 사료"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "74410d3ec9ae2c0ae032d6c158d9794d96d991f915debbd84fbe55188e17019d",
+          "afterHash": "dd30876c7e0651e290a94c5d6363013b48ffcc9f88a8456a29ea9ba2f61cd96f"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 포메라니안 전용 사료: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -969,8 +1235,8 @@
       }
     },
     "royal-canin-mini-light-weight-care-diet-dog-food": {
-      "coreHash": "675596718a5516ba56b2b5e9898c7a6f1079271afe127d0e8ce1f92dfe87eb27",
-      "title": "로얄캐닌 미니 라이트 웨이트 케어: 급여 전 확인할 점",
+      "coreHash": "c48f331b86bbbe9bbf13be827ecb468f1a1bcea27b5e81e8b7c0ddcbcbd82ce9",
+      "title": "로얄캐닌 미니 라이트 웨이트 케어 강아지체중조절 다이어트사료 체중관리, 굶기지 않고 찌우지 않는 기호성과 감량 효과의 솔직한 실구매 팩트체크",
       "sheet": {
         "메타설명": "로얄캐닌 미니 라이트 웨이트 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -981,7 +1247,14 @@
         "제품명": "로얄캐닌 미니 라이트 웨이트 케어"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "675596718a5516ba56b2b5e9898c7a6f1079271afe127d0e8ce1f92dfe87eb27",
+          "afterHash": "c48f331b86bbbe9bbf13be827ecb468f1a1bcea27b5e81e8b7c0ddcbcbd82ce9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 미니 라이트 웨이트 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -995,8 +1268,8 @@
       }
     },
     "royal-canin-cat-dental-care-review": {
-      "coreHash": "f7f0824a4c0ea45680e30bd0a1eae769ccec7232acb575e281d52d23ab388ca5",
-      "title": "로얄캐닌 캣 덴탈 케어: 급여 전 확인할 점",
+      "coreHash": "ad958721d06d42b18926c0a07bb6605a5773d88fe32d1a52c9a94686e1f74d9d",
+      "title": "로얄캐닌 덴탈케어 고양이 구강케어 구강관리, 칫솔질 전쟁에 지친 집사를 위한 구원투수일까?",
       "sheet": {
         "메타설명": "로얄캐닌 캣 덴탈 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1007,7 +1280,14 @@
         "제품명": "로얄캐닌 캣 덴탈 케어"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "f7f0824a4c0ea45680e30bd0a1eae769ccec7232acb575e281d52d23ab388ca5",
+          "afterHash": "ad958721d06d42b18926c0a07bb6605a5773d88fe32d1a52c9a94686e1f74d9d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 덴탈 케어: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1018,8 +1298,8 @@
       }
     },
     "royal-canin-cat-instinctive-gravy-curation-review": {
-      "coreHash": "71e342a740d1a80f07f4f9e8861d9a2b3e8d9e8f0dcb18e561b159bcd25a50f9",
-      "title": "로얄캐닌 캣 인스팅티브 그레이비: 급여 전 확인할 점",
+      "coreHash": "c83106c00d7e2c6d3ad9c573477dcccf8de7643d8a6e736440025c1a17153705",
+      "title": "로얄캐닌 캣 인스팅티브 그레이비, 까다로운 입맛과 음수량 고민을 한 번에 끝내는 집사의 급여 가이드",
       "sheet": {
         "메타설명": "로얄캐닌 캣 인스팅티브 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1030,7 +1310,14 @@
         "제품명": "로얄캐닌 캣 인스팅티브 그레이비"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "71e342a740d1a80f07f4f9e8861d9a2b3e8d9e8f0dcb18e561b159bcd25a50f9",
+          "afterHash": "c83106c00d7e2c6d3ad9c573477dcccf8de7643d8a6e736440025c1a17153705"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 인스팅티브 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1044,8 +1331,8 @@
       }
     },
     "royal-canin-cat-light-weight-care-gravy-review": {
-      "coreHash": "3dddb2d0e360ea5697a59d1fefaa3d48506c0f58e74a7b0d1030e0ce50806714",
-      "title": "로얄캐닌 캣 라이트 웨이트 케어 그레이비: 급여 전 확인할 점",
+      "coreHash": "0f7647eca7192928d8e654b7d2133ae08eb2545335f77dcef98c15d2e3e0af26",
+      "title": "로얄캐닌 캣 라이트 웨이트케어 그레이비 솔직 후기, 뚱묘 다이어트와 음수량을 동시에 잡는 비결과 깐깐한 집사의 현실적 단점 분석",
       "sheet": {
         "메타설명": "로얄캐닌 캣 라이트 웨이트 케어 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1056,7 +1343,14 @@
         "제품명": "로얄캐닌 캣 라이트 웨이트 케어 그레이비"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.236Z",
+          "beforeHash": "3dddb2d0e360ea5697a59d1fefaa3d48506c0f58e74a7b0d1030e0ce50806714",
+          "afterHash": "0f7647eca7192928d8e654b7d2133ae08eb2545335f77dcef98c15d2e3e0af26"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 라이트 웨이트 케어 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1069,8 +1363,8 @@
       }
     },
     "royal-canin-cat-aging-11-gravy-review": {
-      "coreHash": "a567eb8b3da51e5bf77b5be6ec6a38016fb84d2555be0c1c3ae00eb65d79b056",
-      "title": "로얄캐닌 캣 에이징 11+ 그레이비: 급여 전 확인할 점",
+      "coreHash": "4bd6e0f9cff9d55528d4c7431b9502f60fd8fb130a1627bfca68fb5b0cbe3bf1",
+      "title": "로얄캐닌 캣 에이징 11+ 그레이비, 밥 안 먹는 노묘 집사들이 결국 이 파우치로 돌아오는 이유",
       "sheet": {
         "메타설명": "로얄캐닌 캣 에이징 11+ 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1081,7 +1375,14 @@
         "제품명": "로얄캐닌 캣 에이징 11+ 그레이비"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "a567eb8b3da51e5bf77b5be6ec6a38016fb84d2555be0c1c3ae00eb65d79b056",
+          "afterHash": "4bd6e0f9cff9d55528d4c7431b9502f60fd8fb130a1627bfca68fb5b0cbe3bf1"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 에이징 11+ 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1096,8 +1397,8 @@
       }
     },
     "royal-canin-cat-sterilised-gravy-review": {
-      "coreHash": "6b662026e0ac38d8f5a45972977a2e654a643cb5f1a319995950a65438497bae",
-      "title": "로얄캐닌 캣 스테럴라이즈드 그레이비: 급여 전 확인할 점",
+      "coreHash": "ce9cc520e0925043c212c669a06646b410170b60581fef38640109af51fe157b",
+      "title": "로얄캐닌 캣 스테럴라이즈드 그레이비 중성화 후 음수량 고민과 입맛을 단번에 해결하는 방법",
       "sheet": {
         "메타설명": "로얄캐닌 캣 스테럴라이즈드 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1108,7 +1409,14 @@
         "제품명": "로얄캐닌 캣 스테럴라이즈드 그레이비"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "6b662026e0ac38d8f5a45972977a2e654a643cb5f1a319995950a65438497bae",
+          "afterHash": "ce9cc520e0925043c212c669a06646b410170b60581fef38640109af51fe157b"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 스테럴라이즈드 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1122,8 +1430,8 @@
       }
     },
     "royal-canin-kitten-gravy-review": {
-      "coreHash": "cece89309ee025f2e0722c297d9cd612cd0928b598eb8677861cd9a6c914f325",
-      "title": "로얄캐닌 캣 키튼 그레이비: 급여 전 확인할 점",
+      "coreHash": "33d7065e0352b23426a9b6294cbd4572a93449df385b2d6aa7b663456971ba38",
+      "title": "로얄캐닌 캣 키튼 그레이비, 밥 안 먹는 아깽이의 치트키인가 변 냄새 폭탄인가",
       "sheet": {
         "메타설명": "로얄캐닌 캣 키튼 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
         "작성일": "",
@@ -1134,7 +1442,14 @@
         "제품명": "로얄캐닌 캣 키튼 그레이비"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "cece89309ee025f2e0722c297d9cd612cd0928b598eb8677861cd9a6c914f325",
+          "afterHash": "33d7065e0352b23426a9b6294cbd4572a93449df385b2d6aa7b663456971ba38"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로얄캐닌 캣 키튼 그레이비: 급여 대상, 제형과 급여 전 확인할 사항 등 구매 전 알아둘 내용을 정리했습니다. 급여 목적과 건강 상태에 맞는 선택 기준을 확인하세요.",
@@ -1148,8 +1463,8 @@
       }
     },
     "listerine-natural-green-tea-review": {
-      "coreHash": "cdb03702b8c9021d2388922a44393ee87bfeb0a5982447cfe1208d75f9871ce2",
-      "title": "리스테린 내추럴 그린티: 특징과 구매 전 확인사항",
+      "coreHash": "11a67216e07f26c8b3b38530d5ee58976980470f9e5a414f11d3422af3e37f7d",
+      "title": "리스테린 내추럴 그린티 입안 타는 고통 없이 충치까지 잡는 순한 구강청결제",
       "sheet": {
         "메타설명": "리스테린 내추럴 그린티: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1160,7 +1475,14 @@
         "제품명": "리스테린 내추럴 그린티"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "cdb03702b8c9021d2388922a44393ee87bfeb0a5982447cfe1208d75f9871ce2",
+          "afterHash": "11a67216e07f26c8b3b38530d5ee58976980470f9e5a414f11d3422af3e37f7d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "리스테린 내추럴 그린티: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1174,8 +1496,8 @@
       }
     },
     "listerine-coolmint-mouthwash-honest-review": {
-      "coreHash": "33710d717d5fd66912060f8d1ae0856367afab60ec41ba91e2cec61445559806",
-      "title": "리스테린 쿨민트 구강청결제: 특징과 구매 전 확인사항",
+      "coreHash": "e5582d41aab4a295c5cf8f08bc18eea1cfe25dd903d8f662a24786d24b1a52e9",
+      "title": "리스테린 쿨민트 가글 입냄새제거 구강청결제, 지독한 텁텁함도 리셋하는 살균력과 매운맛의 실체까지",
       "sheet": {
         "메타설명": "리스테린 쿨민트 구강청결제: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1186,7 +1508,14 @@
         "제품명": "리스테린 쿨민트 구강청결제"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "33710d717d5fd66912060f8d1ae0856367afab60ec41ba91e2cec61445559806",
+          "afterHash": "e5582d41aab4a295c5cf8f08bc18eea1cfe25dd903d8f662a24786d24b1a52e9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "리스테린 쿨민트 구강청결제: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1200,8 +1529,8 @@
       }
     },
     "listerine-totalcare-mild-zero-alcohol-curation-review": {
-      "coreHash": "f1c8be379e1f249821a6469b10cab9d79fd023125478247400807252da5d2124",
-      "title": "리스테린 토탈케어 마일드: 특징과 구매 전 확인사항",
+      "coreHash": "8a08726b1700b4c60248357870f928accf1c640f75780b71d915a1e44cdf2df8",
+      "title": "리스테린 토탈케어마일드 무알콜 가글 입냄새제거 구강청결제, 매운맛 공포증 없애고 아침 입 냄새까지",
       "sheet": {
         "메타설명": "리스테린 토탈케어 마일드: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1212,7 +1541,14 @@
         "제품명": "리스테린 토탈케어 마일드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "f1c8be379e1f249821a6469b10cab9d79fd023125478247400807252da5d2124",
+          "afterHash": "8a08726b1700b4c60248357870f928accf1c640f75780b71d915a1e44cdf2df8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "리스테린 토탈케어 마일드: 성분 표시, 용법과 주의사항 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1226,8 +1562,8 @@
       }
     },
     "logitech-lift-vertical-mouse-review-guide": {
-      "coreHash": "78b4913b3dc8932d5d44b64a6fd982d8f9801a5fb9b744ebf3130f146abf7536",
-      "title": "로지텍 LIFT 버티컬 마우스: 손 크기와 선택 기준",
+      "coreHash": "ea6ab7e492701a43ec13c9b16aad055a8317b681e9a1759bebf5e2a35582de79",
+      "title": "로지텍 인체공학 리프트 버티컬 무선마우스 블루투스 손목보호 사무용, 손목 통증 끝낼 정착템일까?",
       "sheet": {
         "메타설명": "로지텍 LIFT 버티컬 마우스: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1238,7 +1574,14 @@
         "제품명": "로지텍 LIFT 버티컬 마우스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "78b4913b3dc8932d5d44b64a6fd982d8f9801a5fb9b744ebf3130f146abf7536",
+          "afterHash": "ea6ab7e492701a43ec13c9b16aad055a8317b681e9a1759bebf5e2a35582de79"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 LIFT 버티컬 마우스: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1252,8 +1595,8 @@
       }
     },
     "logitech-g304-lightspeed-gaming-mouse-review": {
-      "coreHash": "74a892558a2d724e852a07743e0252b1c3c022366a30503eda0cb0d3d09b1c50",
-      "title": "로지텍 G304 LIGHTSPEED 게이밍 마우스: 특징과 구매 전 확인사항",
+      "coreHash": "5e96d4309f0f98be1e0e2d875038be7abbe7183de4b2fab147469211644fe45c",
+      "title": "로지텍 G304 LIGHTSPEED 게이밍 마우스, 수많은 찬사 속에서도 놓치지 말아야 할 진짜 구매 가이드",
       "sheet": {
         "메타설명": "로지텍 G304 LIGHTSPEED 게이밍 마우스: 무게, 버튼 구성과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1264,7 +1607,14 @@
         "제품명": "로지텍 G304 LIGHTSPEED 게이밍 마우스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "74a892558a2d724e852a07743e0252b1c3c022366a30503eda0cb0d3d09b1c50",
+          "afterHash": "5e96d4309f0f98be1e0e2d875038be7abbe7183de4b2fab147469211644fe45c"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 G304 LIGHTSPEED 게이밍 마우스: 무게, 버튼 구성과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1275,8 +1625,8 @@
       }
     },
     "logitech-wave-keys-ergonomic-keyboard-review": {
-      "coreHash": "1c234be5583713f934a606c0224e60d719e76381af9ce07bfebf1afdf16158cd",
-      "title": "로지텍 WAVE KEYS 인체공학 키보드: 특징과 구매 전 확인사항",
+      "coreHash": "09a1f7a20d2b4e6fc032fcb8c5729eaa585c8c3425bc23a539a9fec5414ce028",
+      "title": "로지텍 WAVE KEYS 인체공학 사무용 무선 블루투스 키보드 그래파이트, 플런저 손목 통증 줄여주는 현실적인 선택일까?",
       "sheet": {
         "메타설명": "로지텍 WAVE KEYS 인체공학 키보드: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1287,7 +1637,14 @@
         "제품명": "로지텍 WAVE KEYS 인체공학 키보드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "1c234be5583713f934a606c0224e60d719e76381af9ce07bfebf1afdf16158cd",
+          "afterHash": "09a1f7a20d2b4e6fc032fcb8c5729eaa585c8c3425bc23a539a9fec5414ce028"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 WAVE KEYS 인체공학 키보드: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1301,8 +1658,8 @@
       }
     },
     "logitech-g502-x-corded-review": {
-      "coreHash": "96e123499859d81d22d8c44ff80826971b85fadc8285b1018aca01a0b8242b88",
-      "title": "로지텍 G502 X 유선 게이밍 마우스: 특징과 구매 전 확인사항",
+      "coreHash": "09dc7369d88a6c79620d6f96ee976e0c9ea24afc10cd8a83916de76259d3d9f1",
+      "title": "로지텍 G502 X 유선 게이밍 마우스, 89g의 경량화와 하이브리드 스위치로 완성된 명작",
       "sheet": {
         "메타설명": "로지텍 G502 X 유선 게이밍 마우스: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1313,7 +1670,14 @@
         "제품명": "로지텍 G502 X 유선 게이밍 마우스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "96e123499859d81d22d8c44ff80826971b85fadc8285b1018aca01a0b8242b88",
+          "afterHash": "09dc7369d88a6c79620d6f96ee976e0c9ea24afc10cd8a83916de76259d3d9f1"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 G502 X 유선 게이밍 마우스: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1324,8 +1688,8 @@
       }
     },
     "logitech-mx-vertical-ergonomic-mouse-review": {
-      "coreHash": "66046837e080f7b467f0185e2c02c0dd754a0bad0cbb145d5c2f0549a566469e",
-      "title": "로지텍 MX Vertical 버티컬 마우스: 특징과 구매 전 확인사항",
+      "coreHash": "05319379443c276f983eaf4a3368ed31136af2bf1d8b3bb56ba3f19505c48379",
+      "title": "로지텍 MX Vertical 버티컬 무선 마우스, 지긋지긋한 손목 터널 증후군에서 벗어나게 해줄 데스크테리어 종결템일까?",
       "sheet": {
         "메타설명": "로지텍 MX Vertical 버티컬 마우스: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1336,7 +1700,14 @@
         "제품명": "로지텍 MX Vertical 버티컬 마우스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "66046837e080f7b467f0185e2c02c0dd754a0bad0cbb145d5c2f0549a566469e",
+          "afterHash": "05319379443c276f983eaf4a3368ed31136af2bf1d8b3bb56ba3f19505c48379"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 MX Vertical 버티컬 마우스: 손 크기, 그립과 연결 방식 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1350,8 +1721,8 @@
       }
     },
     "logitech-signature-m650-graphite-review": {
-      "coreHash": "0e256efc7154eb7deefee6296816b0c53d02195d0ef3c37c79d29a1ae55b13ce",
-      "title": "로지텍 Signature M650 그래파이트: 특징과 구매 전 확인사항",
+      "coreHash": "7e67b8f8db34fa731e4db603c18e51785a1b918f6e4e0eae95881dfa8a0462e8",
+      "title": "로지텍 Signature M650 블루투스 무선 마우스 그래파이트 도서관과 사무실을 평정한 무소음 클릭과 스마트휠의 압도적 업무 효율",
       "sheet": {
         "메타설명": "로지텍 Signature M650 그래파이트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1362,7 +1733,14 @@
         "제품명": "로지텍 Signature M650 그래파이트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "0e256efc7154eb7deefee6296816b0c53d02195d0ef3c37c79d29a1ae55b13ce",
+          "afterHash": "7e67b8f8db34fa731e4db603c18e51785a1b918f6e4e0eae95881dfa8a0462e8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 Signature M650 그래파이트: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1373,8 +1751,8 @@
       }
     },
     "logitech-lift-vertical-mouse-graphite-review": {
-      "coreHash": "d890bd6156333ae988e62383cc4c0752a7b7f31a2ace832648aaca7a30499f8f",
-      "title": "로지텍 LIFT 그래파이트: 연결과 관리 가이드",
+      "coreHash": "e7649f4e030e3965dca19c47268eed92daf2820e775e79ee3c67d9b99d3e9658",
+      "title": "로지텍 LIFT 버티컬 무선 마우스 그래파이트 한 달 실사용 후기, 손목 통증 해방과 치명적 손 크기 단점 분석",
       "sheet": {
         "메타설명": "로지텍 LIFT 그래파이트: 연결 환경, 그립 관리와 기기 선택 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1385,7 +1763,14 @@
         "제품명": "로지텍 LIFT 그래파이트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.237Z",
+          "beforeHash": "d890bd6156333ae988e62383cc4c0752a7b7f31a2ace832648aaca7a30499f8f",
+          "afterHash": "e7649f4e030e3965dca19c47268eed92daf2820e775e79ee3c67d9b99d3e9658"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 LIFT 그래파이트: 연결 환경, 그립 관리와 기기 선택 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1399,8 +1784,8 @@
       }
     },
     "logitech-pro-x-superlight-2-black-review": {
-      "coreHash": "72c76a8efcc98df05f876a1364f08cb5f688da6bc15216b1219244e5dbae972c",
-      "title": "로지텍 PRO X SUPERLIGHT 2 블랙: 특징과 구매 전 확인사항",
+      "coreHash": "45e9cd4af97ae6f14b6ec3081ea5dc359afd72c81c05136c104c1cf74ef371ec",
+      "title": "로지텍 PRO X SUPERLIGHT2 지슈라2 게이밍마우스 블랙, 프로들이 찬사한 이유와 호불호 갈리는 클릭감",
       "sheet": {
         "메타설명": "로지텍 PRO X SUPERLIGHT 2 블랙: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1411,7 +1796,14 @@
         "제품명": "로지텍 PRO X SUPERLIGHT 2 블랙"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "72c76a8efcc98df05f876a1364f08cb5f688da6bc15216b1219244e5dbae972c",
+          "afterHash": "45e9cd4af97ae6f14b6ec3081ea5dc359afd72c81c05136c104c1cf74ef371ec"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 PRO X SUPERLIGHT 2 블랙: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1422,8 +1814,8 @@
       }
     },
     "logitech-mobi-fold-wireless-bluetooth-mouse-graphite-review": {
-      "coreHash": "68caca29ff8f34686df8be2bdc6b4aeedb80aae2296e20771d2c54cd026dd46f",
-      "title": "로지텍 Mobi Fold 접이식 마우스 그래파이트: 특징과 구매 전 확인사항",
+      "coreHash": "13efd554e58fd1032c0b7e124e222cdd58fc43de7775f151e810173559a1dd42",
+      "title": "로지텍 Mobi Fold 무선 블루투스 마우스 접이식 폴더블 무소음 그래파이트 휴대성과 클릭감",
       "sheet": {
         "메타설명": "로지텍 Mobi Fold 접이식 마우스 그래파이트: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1434,7 +1826,14 @@
         "제품명": "로지텍 Mobi Fold 접이식 마우스 그래파이트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "68caca29ff8f34686df8be2bdc6b4aeedb80aae2296e20771d2c54cd026dd46f",
+          "afterHash": "13efd554e58fd1032c0b7e124e222cdd58fc43de7775f151e810173559a1dd42"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 Mobi Fold 접이식 마우스 그래파이트: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1448,8 +1847,8 @@
       }
     },
     "logitech-alto-keys-k98m-lilac-marble-switch-review": {
-      "coreHash": "bd3b82967110285e981cb4130f57a8a6ce37ba6e839035eb5541d4a891c92d57",
-      "title": "로지텍 Alto Keys K98M 라일락 키보드: 특징과 구매 전 확인사항",
+      "coreHash": "1c16dac68f5ed0386190a334bf0b0a13894148544ef9dd1d02ba9137946e4bfa",
+      "title": "로지텍 Alto Keys K98M 무선 키보드 라일락, 마블축 내돈내산 실사용 후기: 감성 데스크테리어와 정갈한 조약돌 타건감의 조화",
       "sheet": {
         "메타설명": "로지텍 Alto Keys K98M 라일락 키보드: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1460,7 +1859,14 @@
         "제품명": "로지텍 Alto Keys K98M 라일락 키보드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "bd3b82967110285e981cb4130f57a8a6ce37ba6e839035eb5541d4a891c92d57",
+          "afterHash": "1c16dac68f5ed0386190a334bf0b0a13894148544ef9dd1d02ba9137946e4bfa"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 Alto Keys K98M 라일락 키보드: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1474,8 +1880,8 @@
       }
     },
     "logitech-keys-to-go-2-lilac-review-pros-and-cons": {
-      "coreHash": "67cbe6deac0a009abe5ddf1b364f31f4ce730c3cda55236e1b366259d7313085",
-      "title": "로지텍 KEYS-TO-GO 2 라일락: 휴대용 키보드 선택",
+      "coreHash": "5d75ee707ffb113672272669f0ecc11f8e4d480b2dd35a44751056044e5b4503",
+      "title": "로지텍 KEYS-TO-GO 2 휴대용 블루투스 키보드 라일락, 팬터그래프(Pantograph) 극강의 휴대성과 커버 일체형의 편리함 뒤에 숨은 치명적 단점까지",
       "sheet": {
         "메타설명": "로지텍 KEYS-TO-GO 2 라일락: 휴대성, 키 배열과 배터리 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1486,7 +1892,14 @@
         "제품명": "로지텍 KEYS-TO-GO 2 라일락"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "67cbe6deac0a009abe5ddf1b364f31f4ce730c3cda55236e1b366259d7313085",
+          "afterHash": "5d75ee707ffb113672272669f0ecc11f8e4d480b2dd35a44751056044e5b4503"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 KEYS-TO-GO 2 라일락: 휴대성, 키 배열과 배터리 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1499,8 +1912,8 @@
       }
     },
     "logitech-g321-wireless-gaming-headset-review": {
-      "coreHash": "41c2f21a92daee488cabe08832020cbc16f3b9fcc41cd1f4b5602f68c05823bf",
-      "title": "로지텍 G321 무선 게이밍 헤드셋: 특징과 구매 전 확인사항",
+      "coreHash": "3dd4a80fe4f07c053cdf5a4e5a75b1d91b4198038765991d1a93435fe0b393ae",
+      "title": "로지텍 G321 무선 게이밍 헤드셋, 장시간 착용감과 가벼운 무게로 승부하는 가성비 무선의 실체",
       "sheet": {
         "메타설명": "로지텍 G321 무선 게이밍 헤드셋: 연결 방식, 착용 조건과 충전 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1511,7 +1924,14 @@
         "제품명": "로지텍 G321 무선 게이밍 헤드셋"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "41c2f21a92daee488cabe08832020cbc16f3b9fcc41cd1f4b5602f68c05823bf",
+          "afterHash": "3dd4a80fe4f07c053cdf5a4e5a75b1d91b4198038765991d1a93435fe0b393ae"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 G321 무선 게이밍 헤드셋: 연결 방식, 착용 조건과 충전 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1524,8 +1944,8 @@
       }
     },
     "logitech-pebble2-m350s-bluetooth-mouse-curation-review": {
-      "coreHash": "faf2e7ecdef77f9d2d127b81411b22bf466a934d5b6944738bc8dae2aa353db5",
-      "title": "로지텍 Pebble 2 M350S 블루투스 마우스: 특징과 구매 전 확인사항",
+      "coreHash": "d001c035cd8d4505852d3bfe3f50e69115dd547b835aa22e66146b7a3eb850e6",
+      "title": "로지텍 Pebble2 M350S 페블 블루투스 무선 마우스, 3대 멀티페어링과 무소음의 완벽한 진화 그러나 극단적 슬림함이 부른 손목 호불호",
       "sheet": {
         "메타설명": "로지텍 Pebble 2 M350S 블루투스 마우스: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1536,7 +1956,14 @@
         "제품명": "로지텍 Pebble 2 M350S 블루투스 마우스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "faf2e7ecdef77f9d2d127b81411b22bf466a934d5b6944738bc8dae2aa353db5",
+          "afterHash": "d001c035cd8d4505852d3bfe3f50e69115dd547b835aa22e66146b7a3eb850e6"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 Pebble 2 M350S 블루투스 마우스: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1550,8 +1977,8 @@
       }
     },
     "logitech-g102-lightsync-black-honest-review": {
-      "coreHash": "8ca386d85023333139a7f62e26ee8b3a7c2fd01704e188e608bc9a7bf5b07bc1",
-      "title": "로지텍 G102 LIGHTSYNC 블랙: 특징과 구매 전 확인사항",
+      "coreHash": "969a9c65e14a9813f153926abdf1cbd7a15cad37f1eab2b73402a71586d1fa57",
+      "title": "로지텍 G102 2세대 LIGHTSYNC 게이밍 마우스 블랙, 10년째 PC방과 책상을 점령한 국민 마우스",
       "sheet": {
         "메타설명": "로지텍 G102 LIGHTSYNC 블랙: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1562,7 +1989,14 @@
         "제품명": "로지텍 G102 LIGHTSYNC 블랙"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "8ca386d85023333139a7f62e26ee8b3a7c2fd01704e188e608bc9a7bf5b07bc1",
+          "afterHash": "969a9c65e14a9813f153926abdf1cbd7a15cad37f1eab2b73402a71586d1fa57"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 G102 LIGHTSYNC 블랙: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1573,8 +2007,8 @@
       }
     },
     "logitech-mk540-wireless-combo-keyboard-mouse-review": {
-      "coreHash": "5017026f101cf03a9adf5f3347c157d12d160c5af83788387bb64218244a5166",
-      "title": "로지텍 MK540 무선 키보드·마우스 세트: 특징과 구매 전 확인사항",
+      "coreHash": "b62b5e0fa3796b5b2da8c556e38b3465d87e7959f8a7b0a450f03263c3b7ebee",
+      "title": "로지텍 MK540 콤보 무선 키보드 마우스 세트, 정갈한 손목 편안함과 압도적인 지속력으로 완성한 오피스 데스크의 정석",
       "sheet": {
         "메타설명": "로지텍 MK540 무선 키보드·마우스 세트: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1585,7 +2019,14 @@
         "제품명": "로지텍 MK540 무선 키보드·마우스 세트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "5017026f101cf03a9adf5f3347c157d12d160c5af83788387bb64218244a5166",
+          "afterHash": "b62b5e0fa3796b5b2da8c556e38b3465d87e7959f8a7b0a450f03263c3b7ebee"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 MK540 무선 키보드·마우스 세트: 클릭 방식, 휴대성과 연결 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1599,8 +2040,8 @@
       }
     },
     "logitech-keys-to-go-2-pale-gray-review": {
-      "coreHash": "999690d8233b0031f8ca44bf35bedd3ced552cf4b78723dacab130ab87145ca3",
-      "title": "로지텍 KEYS-TO-GO 2 페일그레이: 배터리와 관리",
+      "coreHash": "8b0592f2a0494a36290fda741e1622e5754997ffb75ccf22a05217107f2e4dbb",
+      "title": "로지텍 KEYS-TO-GO 2 휴대용 블루투스 키보드 페일그레이, 팬터그래프 가방에 넣는 순간 무게가 사라지는 극강의 슬림함",
       "sheet": {
         "메타설명": "로지텍 KEYS-TO-GO 2 페일그레이: 교체형 배터리, 키 배열과 휴대 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1611,7 +2052,14 @@
         "제품명": "로지텍 KEYS-TO-GO 2 페일그레이"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "999690d8233b0031f8ca44bf35bedd3ced552cf4b78723dacab130ab87145ca3",
+          "afterHash": "8b0592f2a0494a36290fda741e1622e5754997ffb75ccf22a05217107f2e4dbb"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 KEYS-TO-GO 2 페일그레이: 교체형 배터리, 키 배열과 휴대 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1624,8 +2072,8 @@
       }
     },
     "logitech-mk295-silent-combo-offwhite-review": {
-      "coreHash": "865db123b3f2f83ee4d5ca95bacd3d8f48b042f4bea53cd85de4b2fdfde97c7e",
-      "title": "로지텍 MK295 Silent Combo 오프화이트: 특징과 구매 전 확인사항",
+      "coreHash": "8812208292e51de4459492c1ae82e0b5dfaddb1d1a73079d197051b37fa02d7b",
+      "title": "로지텍 MK295 Silent Combo 오프화이트, 멤브레인 놀라운 무소음의 세계",
       "sheet": {
         "메타설명": "로지텍 MK295 Silent Combo 오프화이트: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1636,7 +2084,14 @@
         "제품명": "로지텍 MK295 Silent Combo 오프화이트"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "865db123b3f2f83ee4d5ca95bacd3d8f48b042f4bea53cd85de4b2fdfde97c7e",
+          "afterHash": "8812208292e51de4459492c1ae82e0b5dfaddb1d1a73079d197051b37fa02d7b"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 MK295 Silent Combo 오프화이트: 배열, 연결 방식과 설치 공간 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1650,8 +2105,8 @@
       }
     },
     "logitech-mx-anywhere-3s-for-mac-space-gray-review": {
-      "coreHash": "676b75e514aa425a4cdb467bd3fd13389394a9d445993ee788e717e944e0648e",
-      "title": "로지텍 MX Anywhere 3S for Mac 스페이스 그레이: 특징과 구매 전 확인사항",
+      "coreHash": "e2136a763b3acd0995062274ff411f0b8273f279232a3c84a255bfb32dbe99fe",
+      "title": "로지텍 MX ANYWHERE 3S for Mac 무선 블루투스 마우스 스페이스 그레이, 밖에서 일하는 맥북 유저를 위한 무소음 트래킹 종결템",
       "sheet": {
         "메타설명": "로지텍 MX Anywhere 3S for Mac 스페이스 그레이: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1662,7 +2117,14 @@
         "제품명": "로지텍 MX Anywhere 3S for Mac 스페이스 그레이"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "676b75e514aa425a4cdb467bd3fd13389394a9d445993ee788e717e944e0648e",
+          "afterHash": "e2136a763b3acd0995062274ff411f0b8273f279232a3c84a255bfb32dbe99fe"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 MX Anywhere 3S for Mac 스페이스 그레이: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1673,8 +2135,8 @@
       }
     },
     "logitech-g522-lightspeed-wireless-gaming-headset-review": {
-      "coreHash": "dfc16c0cca2552d345b4cf34e7aacfa753631ec806bc860b5bdb0eba4128b135",
-      "title": "로지텍 G522 LIGHTSPEED 무선 게이밍 헤드셋: 특징과 구매 전 확인사항",
+      "coreHash": "c5a3bf67dfe82fe107e454365d13adedf9511954cc13639451ccc5afbe433424",
+      "title": "로지텍 G522 LIGHTSPEED 무선 게이밍 헤드셋 290g 가벼운 착용감과 90시간 배터리의 매력",
       "sheet": {
         "메타설명": "로지텍 G522 LIGHTSPEED 무선 게이밍 헤드셋: 연결 방식, 착용 조건과 충전 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -1685,7 +2147,14 @@
         "제품명": "로지텍 G522 LIGHTSPEED 무선 게이밍 헤드셋"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "dfc16c0cca2552d345b4cf34e7aacfa753631ec806bc860b5bdb0eba4128b135",
+          "afterHash": "c5a3bf67dfe82fe107e454365d13adedf9511954cc13639451ccc5afbe433424"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "로지텍 G522 LIGHTSPEED 무선 게이밍 헤드셋: 연결 방식, 착용 조건과 충전 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -1698,8 +2167,8 @@
       }
     },
     "mynormal-sugar-free-peanut-butter-crunch-review": {
-      "coreHash": "3bfd173d3f46f2fe951e4fc321a2c0383566aaf22019dcc39b2dce299b245330",
-      "title": "마이노멀 무가당 땅콩버터 크런치: 특징과 구매 전 확인사항",
+      "coreHash": "695e11771f86921510d53979e2309c40cc43707b149c14ef32c2d9e362c2b8a9",
+      "title": "이노멀 무가당 100% 땅콩버터 크런치 외 1종 (땅콩잼, 피넛버터) 설탕 0g의 순수한 고소함과 유분 분리의 현실적 불편함",
       "sheet": {
         "메타설명": "마이노멀 무가당 땅콩버터 크런치: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1710,7 +2179,14 @@
         "제품명": "마이노멀 무가당 땅콩버터 크런치"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.238Z",
+          "beforeHash": "3bfd173d3f46f2fe951e4fc321a2c0383566aaf22019dcc39b2dce299b245330",
+          "afterHash": "695e11771f86921510d53979e2309c40cc43707b149c14ef32c2d9e362c2b8a9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 무가당 땅콩버터 크런치: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1724,8 +2200,8 @@
       }
     },
     "mynormal-liquid-allulose-review-curation": {
-      "coreHash": "7cf3f44a9c124cc827248fd0950ecb02092b6742088497dabf7ff66ff246522b",
-      "title": "마이노멀 액상 알룰로스: 특징과 구매 전 확인사항",
+      "coreHash": "18ce7b05382e965e8e8d0e85fc06c2e5e445d1266fc9b77282b4459d6de92e71",
+      "title": "마이노멀 액상 알룰로스 설탕대체 감미료 스테비아 나한과, 혈당 걱정 없이 즐기는 달콤함의 종착역일까?",
       "sheet": {
         "메타설명": "마이노멀 액상 알룰로스: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1736,7 +2212,14 @@
         "제품명": "마이노멀 액상 알룰로스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "7cf3f44a9c124cc827248fd0950ecb02092b6742088497dabf7ff66ff246522b",
+          "afterHash": "18ce7b05382e965e8e8d0e85fc06c2e5e445d1266fc9b77282b4459d6de92e71"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 액상 알룰로스: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1750,8 +2233,8 @@
       }
     },
     "mynormal-zero-choc-cookie-review": {
-      "coreHash": "b980704d66f1cdddf513b4da47cbdff67b3c065e5e8f54f7111737fefb92c85f",
-      "title": "마이노멀 제로촉 저당 초코칩 쿠키: 특징과 구매 전 확인사항",
+      "coreHash": "b38186014ca012d613d13f3008fba9a3c84493ca5c4e0121ef2222f1871751ed",
+      "title": "마이노멀 밀가루 없는 촉촉한 제로촉 12개입 저당 초코칩 쿠키 무설탕, 입터짐 방지용으로 쟁여둘 만한 진짜 이유와 아쉬운 점",
       "sheet": {
         "메타설명": "마이노멀 제로촉 저당 초코칩 쿠키: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1762,7 +2245,14 @@
         "제품명": "마이노멀 제로촉 저당 초코칩 쿠키"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "b980704d66f1cdddf513b4da47cbdff67b3c065e5e8f54f7111737fefb92c85f",
+          "afterHash": "b38186014ca012d613d13f3008fba9a3c84493ca5c4e0121ef2222f1871751ed"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 제로촉 저당 초코칩 쿠키: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1776,8 +2266,8 @@
       }
     },
     "mynormal-soy-protein-noodle-review-guide": {
-      "coreHash": "7d4a552c833e7dcba563393cd2c2c54b05018c2bf9b1b0715cf8d0cbd1344499",
-      "title": "마이노멀 국산콩 두부면: 특징과 구매 전 확인사항",
+      "coreHash": "436a19faa905fbfcf7b06d59f93ebc0bab0d8154a80f9c4f9c7a1d6d21f662be",
+      "title": "마이노멀 100% 국산콩 두부면 저칼로리 두유면 식단 단백 글루텐프리, 퍽퍽한 식단 관리에 지친 다이어터를 위한 구원투수일까?",
       "sheet": {
         "메타설명": "마이노멀 국산콩 두부면: 조리법, 식감과 원재료 확인 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1788,7 +2278,14 @@
         "제품명": "마이노멀 국산콩 두부면"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "7d4a552c833e7dcba563393cd2c2c54b05018c2bf9b1b0715cf8d0cbd1344499",
+          "afterHash": "436a19faa905fbfcf7b06d59f93ebc0bab0d8154a80f9c4f9c7a1d6d21f662be"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 국산콩 두부면: 조리법, 식감과 원재료 확인 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1801,8 +2298,8 @@
       }
     },
     "mynormal-low-sugar-black-sesame-salad-dressing-review": {
-      "coreHash": "e268ac5faf6922977f6d37a94a1b2195025e30135e2d41630c2dbae79655e744",
-      "title": "마이노멀 저당 참깨·흑임자 드레싱: 특징과 구매 전 확인사항",
+      "coreHash": "b55a31a1a6c16b61255318aa57bf009320186f36b2157fa3633a374dfe4bce7d",
+      "title": "마이노멀 저당 샐러드 드레싱 참깨 흑임자 소스 식단 정체기 뚫어주는 활용법 총정리",
       "sheet": {
         "메타설명": "마이노멀 저당 참깨·흑임자 드레싱: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1813,7 +2310,14 @@
         "제품명": "마이노멀 저당 참깨·흑임자 드레싱"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "e268ac5faf6922977f6d37a94a1b2195025e30135e2d41630c2dbae79655e744",
+          "afterHash": "b55a31a1a6c16b61255318aa57bf009320186f36b2157fa3633a374dfe4bce7d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 참깨·흑임자 드레싱: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1827,8 +2331,8 @@
       }
     },
     "mynormal-extra-virgin-olive-oil-mayonnaise-review": {
-      "coreHash": "85af74dffd6371d15c3ae6c5a93c5af560683b9753f14233bf7040dd4ea757f4",
-      "title": "마이노멀 올리브오일 마요네즈: 특징과 구매 전 확인사항",
+      "coreHash": "1440d23f8ebbd10fec84729cddfb6c1a0e048738f7cbe7eaaf53c22fdb796cd3",
+      "title": "마이노멀 엑스트라버진 올리브오일 마요네즈 성분표와 풍미까지 따져본 식단러의 최종 정착기",
       "sheet": {
         "메타설명": "마이노멀 올리브오일 마요네즈: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1839,7 +2343,14 @@
         "제품명": "마이노멀 올리브오일 마요네즈"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "85af74dffd6371d15c3ae6c5a93c5af560683b9753f14233bf7040dd4ea757f4",
+          "afterHash": "1440d23f8ebbd10fec84729cddfb6c1a0e048738f7cbe7eaaf53c22fdb796cd3"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 올리브오일 마요네즈: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1853,8 +2364,8 @@
       }
     },
     "mynormal-low-sugar-strawberry-jam-review": {
-      "coreHash": "1dcd6b9b499b0e44802c84e28e3cc335acc547647eb76f0cab30e7c7805beb29",
-      "title": "마이노멀 저당 딸기잼: 특징과 구매 전 확인사항",
+      "coreHash": "04dbdc731d776602d734b19b3099f7bad0ce6ad9f725f977a849b8b11d02fde3",
+      "title": "마이노멀 저당 저칼로리 딸기잼, 다이어터의 식탁을 구원했지만 호불호 갈리는 진짜 이유",
       "sheet": {
         "메타설명": "마이노멀 저당 딸기잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1865,7 +2376,14 @@
         "제품명": "마이노멀 저당 딸기잼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "1dcd6b9b499b0e44802c84e28e3cc335acc547647eb76f0cab30e7c7805beb29",
+          "afterHash": "04dbdc731d776602d734b19b3099f7bad0ce6ad9f725f977a849b8b11d02fde3"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 딸기잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1879,8 +2397,8 @@
       }
     },
     "mynormal-brown-rice-zero-chip-salty-review": {
-      "coreHash": "72cc08cdda6b6fc594751c0d8652df7b2c200c1675b89cad0ad87799c5dc2d7b",
-      "title": "마이노멀 현미 제로칩 솔티: 특징과 구매 전 확인사항",
+      "coreHash": "8285a94bbb39af209c6c6b94bb77299cb72f810141aca1713a0e1b9daa6e85d7",
+      "title": "마이노멀 밀가루 없이 현미로 만든 제로칩 솔티, 다이어터들의 밤을 구원한 바삭함과 치명적인 한 끗 차이",
       "sheet": {
         "메타설명": "마이노멀 현미 제로칩 솔티: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1891,7 +2409,14 @@
         "제품명": "마이노멀 현미 제로칩 솔티"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "72cc08cdda6b6fc594751c0d8652df7b2c200c1675b89cad0ad87799c5dc2d7b",
+          "afterHash": "8285a94bbb39af209c6c6b94bb77299cb72f810141aca1713a0e1b9daa6e85d7"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 현미 제로칩 솔티: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1905,8 +2430,8 @@
       }
     },
     "mynormal-low-sugar-pint-icecream-review": {
-      "coreHash": "73fac8e5d29b213794d804375b46f05f42c06091c46d253bd499a08305ee688b",
-      "title": "마이노멀 저당 파인트 아이스크림: 특징과 구매 전 확인사항",
+      "coreHash": "9adcd04098a36812fff677021811fd9236103e1998df20fd22253de76b4a15e8",
+      "title": "마이노멀 저당 파인트 아이스크림, 야식 죄책감 덜어주는 대체당 특유의 텁텁함 없는 인생 디저트",
       "sheet": {
         "메타설명": "마이노멀 저당 파인트 아이스크림: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1917,7 +2442,14 @@
         "제품명": "마이노멀 저당 파인트 아이스크림"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "73fac8e5d29b213794d804375b46f05f42c06091c46d253bd499a08305ee688b",
+          "afterHash": "9adcd04098a36812fff677021811fd9236103e1998df20fd22253de76b4a15e8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 파인트 아이스크림: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1931,8 +2463,8 @@
       }
     },
     "mynormal-low-sugar-ketchup-curation-review": {
-      "coreHash": "5b7a058183533df694e6dd6d432e1417251e1f3db0f5a500b889049da87c8d59",
-      "title": "마이노멀 저당 케첩: 특징과 구매 전 확인사항",
+      "coreHash": "c107c2fc4481130304980de939ce1da8c564d35de811e18920a42c2e94c8c60c",
+      "title": ": 마이노멀 저당 저칼로리 케찹 (진하고 맛있는 토마토 케첩) 식단 정체기 극복을 위한 솔직 큐레이션",
       "sheet": {
         "메타설명": "마이노멀 저당 케첩: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1943,7 +2475,14 @@
         "제품명": "마이노멀 저당 케첩"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "5b7a058183533df694e6dd6d432e1417251e1f3db0f5a500b889049da87c8d59",
+          "afterHash": "c107c2fc4481130304980de939ce1da8c564d35de811e18920a42c2e94c8c60c"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 케첩: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1957,8 +2496,8 @@
       }
     },
     "mynormal-allulose-zero-gummy-sour-bear-review": {
-      "coreHash": "ccd2e29ae4a1b9047f1bf8a77a2488c5c0f7dc732d9456df72559cafee0c42f1",
-      "title": "마이노멀 알룰로스 제로젤리 사워베어: 특징과 구매 전 확인사항",
+      "coreHash": "f1587b8cd660cbca38cf66bef7f1d065251917cfd6438ccfadf868e275041d67",
+      "title": "마이노멀 알룰로스 제로젤리 사워베어 다이어트 중 터진 입터짐 막아줄 구원투수일까?",
       "sheet": {
         "메타설명": "마이노멀 알룰로스 제로젤리 사워베어: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1969,7 +2508,14 @@
         "제품명": "마이노멀 알룰로스 제로젤리 사워베어"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "ccd2e29ae4a1b9047f1bf8a77a2488c5c0f7dc732d9456df72559cafee0c42f1",
+          "afterHash": "f1587b8cd660cbca38cf66bef7f1d065251917cfd6438ccfadf868e275041d67"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 알룰로스 제로젤리 사워베어: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -1983,8 +2529,8 @@
       }
     },
     "mynormal-low-sugar-gochujang-candid-review": {
-      "coreHash": "df88d311ca56c4f97148385c86d3fdba58e21faab850c721767a9c7087c84635",
-      "title": "마이노멀 국산 저당 고추장: 특징과 구매 전 확인사항",
+      "coreHash": "b3db7fdf8842c3d9b6d71a5703e40632f66e64e1af98b4445a8dff450d30150f",
+      "title": ": 마이노멀 국산 저당 태양초 고추장 성분 분석과 식단 관리 중 매운맛을 지켜주는 현실",
       "sheet": {
         "메타설명": "마이노멀 국산 저당 고추장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -1995,7 +2541,14 @@
         "제품명": "마이노멀 국산 저당 고추장"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "df88d311ca56c4f97148385c86d3fdba58e21faab850c721767a9c7087c84635",
+          "afterHash": "b3db7fdf8842c3d9b6d71a5703e40632f66e64e1af98b4445a8dff450d30150f"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 국산 저당 고추장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2009,8 +2562,8 @@
       }
     },
     "mynormal-c8-mct-oil-500ml-review-guide": {
-      "coreHash": "d9bd59f7c01fc8be03ab7acd07d2f00b73c0029ec25822bd1df4cfbe4f58f58e",
-      "title": "마이노멀 C8 MCT 오일 500ml: 특징과 구매 전 확인사항",
+      "coreHash": "45020da3257fa45a861db923024e548ba33bac96ea80636630fc99c2714aee6e",
+      "title": "마이노멀 C8 MCT오일 500ml (코코넛오일 100%) 방탄커피 필수템으로 불리는 진짜 이유와 속쓰림 없는 섭취 가이드",
       "sheet": {
         "메타설명": "마이노멀 C8 MCT 오일 500ml: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2021,7 +2574,14 @@
         "제품명": "마이노멀 C8 MCT 오일 500ml"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "d9bd59f7c01fc8be03ab7acd07d2f00b73c0029ec25822bd1df4cfbe4f58f58e",
+          "afterHash": "45020da3257fa45a861db923024e548ba33bac96ea80636630fc99c2714aee6e"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 C8 MCT 오일 500ml: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2035,8 +2595,8 @@
       }
     },
     "mynormal-low-calorie-blueberry-jam-honest-review": {
-      "coreHash": "da67ede6268015fb98f0797273309ccdb493240822613d62f1e1238584bcda29",
-      "title": "마이노멀 저당 블루베리잼: 특징과 구매 전 확인사항",
+      "coreHash": "671ae3865aa62c0f1aac499cca03650090ef9aba76a5371f535565336a4c9753",
+      "title": "마이노멀 저당 저칼로리 블루베리잼 당류 걱정 덜어주는 장단점",
       "sheet": {
         "메타설명": "마이노멀 저당 블루베리잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2047,7 +2607,14 @@
         "제품명": "마이노멀 저당 블루베리잼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.239Z",
+          "beforeHash": "da67ede6268015fb98f0797273309ccdb493240822613d62f1e1238584bcda29",
+          "afterHash": "671ae3865aa62c0f1aac499cca03650090ef9aba76a5371f535565336a4c9753"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 블루베리잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2061,8 +2628,8 @@
       }
     },
     "mynormal-unsweetened-peanut-butter-stick-salty-review": {
-      "coreHash": "ad9de3ecdaed7b28c85771aa3a5ddd2703b5b98a59e79529ccf4c1939ce94492",
-      "title": "마이노멀 무가당 땅콩버터 스틱 솔티: 특징과 구매 전 확인사항",
+      "coreHash": "2f8e24057c25de1b72c85d05f659170eeb6b51701936c6f90a2dfe39f7f50327",
+      "title": "마이노멀 100% 무가당 땅콩버터 스틱 솔티, 병째 굳어버리던 땅콩버터의 고통을 끝낸 클린 키토의 구원투수",
       "sheet": {
         "메타설명": "마이노멀 무가당 땅콩버터 스틱 솔티: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2073,7 +2640,14 @@
         "제품명": "마이노멀 무가당 땅콩버터 스틱 솔티"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "ad9de3ecdaed7b28c85771aa3a5ddd2703b5b98a59e79529ccf4c1939ce94492",
+          "afterHash": "2f8e24057c25de1b72c85d05f659170eeb6b51701936c6f90a2dfe39f7f50327"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 무가당 땅콩버터 스틱 솔티: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2087,8 +2661,8 @@
       }
     },
     "mynormal-low-sugar-ssamjang-review": {
-      "coreHash": "9169dcea0cf00f5170e3a4a5bb555d4e956ac049fe314d7f344acca778544419",
-      "title": "마이노멀 국산 저당 쌈장: 특징과 구매 전 확인사항",
+      "coreHash": "bab95412bbd3a2345a884f531329b36d26fd2693daba8887cb49540e69e55181",
+      "title": "마이노멀 국산 저당 쌈장 속세의 맛과 당류 다이어트를 한 번에 잡았을까?",
       "sheet": {
         "메타설명": "마이노멀 국산 저당 쌈장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2099,7 +2673,14 @@
         "제품명": "마이노멀 국산 저당 쌈장"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "9169dcea0cf00f5170e3a4a5bb555d4e956ac049fe314d7f344acca778544419",
+          "afterHash": "bab95412bbd3a2345a884f531329b36d26fd2693daba8887cb49540e69e55181"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 국산 저당 쌈장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2113,8 +2694,8 @@
       }
     },
     "mynormal-allulose-chocoball-review": {
-      "coreHash": "835f22edb5541eaea6a9038691f23794fe14b02870ae70e8e52c03cc200521fa",
-      "title": "마이노멀 알룰로스 저당 초코볼: 특징과 구매 전 확인사항",
+      "coreHash": "3d1066d981ff5a2533a7d9d1fe489bb6dfdcba17036b137d72916cfd2000d507",
+      "title": "마이노멀 알룰로스 저당 초코볼 몰티져스 부럽지 않은 당류 1g의 바삭함과 치명적인 단점",
       "sheet": {
         "메타설명": "마이노멀 알룰로스 저당 초코볼: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2125,7 +2706,14 @@
         "제품명": "마이노멀 알룰로스 저당 초코볼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "835f22edb5541eaea6a9038691f23794fe14b02870ae70e8e52c03cc200521fa",
+          "afterHash": "3d1066d981ff5a2533a7d9d1fe489bb6dfdcba17036b137d72916cfd2000d507"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 알룰로스 저당 초코볼: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2139,8 +2727,8 @@
       }
     },
     "mynormal-low-sugar-oyster-sauce-honest-curation": {
-      "coreHash": "b79bf080149f69e62426855607a1cc15f2d886ab63a6a34c45bb2ddf8156b298",
-      "title": "마이노멀 저당 굴소스: 특징과 구매 전 확인사항",
+      "coreHash": "537b8ceb813a23f652e6f83cdf8687d0129977a7d2a5f4e5608a06f8046ea103",
+      "title": "마이노멀 저당 굴소스, 식단의 품격을 높이는 타협 없는 감칠맛과 텍스처의 실체",
       "sheet": {
         "메타설명": "마이노멀 저당 굴소스: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2151,7 +2739,14 @@
         "제품명": "마이노멀 저당 굴소스"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "b79bf080149f69e62426855607a1cc15f2d886ab63a6a34c45bb2ddf8156b298",
+          "afterHash": "537b8ceb813a23f652e6f83cdf8687d0129977a7d2a5f4e5608a06f8046ea103"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 굴소스: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2165,8 +2760,8 @@
       }
     },
     "mynormal-low-sugar-honey-mustard-review": {
-      "coreHash": "faea8910f472dab5ad72fec9139cbbfff1f9f8f7da8b9d9e05bf2c796db87075",
-      "title": "마이노멀 저당 허니 머스타드: 특징과 구매 전 확인사항",
+      "coreHash": "d9782dca0ad674ccb674dfcd9d37745d6b2acc1e3a64f6294fdc48e312398c1a",
+      "title": "마이노멀 저당 허니 머스타드 소스, 다이어트 식단을 살려낸 맛과 아쉬운 단점",
       "sheet": {
         "메타설명": "마이노멀 저당 허니 머스타드: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2177,7 +2772,14 @@
         "제품명": "마이노멀 저당 허니 머스타드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "faea8910f472dab5ad72fec9139cbbfff1f9f8f7da8b9d9e05bf2c796db87075",
+          "afterHash": "d9782dca0ad674ccb674dfcd9d37745d6b2acc1e3a64f6294fdc48e312398c1a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 허니 머스타드: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2191,8 +2793,8 @@
       }
     },
     "mynormal-black-bean-tofu-noodle-review": {
-      "coreHash": "791bd27de8a1bc006bab9007feab34dfd010ddec36683acacfb72101dca1af50",
-      "title": "마이노멀 국산 서리태 두부면: 특징과 구매 전 확인사항",
+      "coreHash": "c4647dfc1ffb2a399320bfde236b4403d2aa116339099844a6e9bbf77d5e64b8",
+      "title": "마이노멀 두부면 (100% 국산 서리태) 뚝뚝 끊기는 두부면의 한계를 넘어선 식감과 소화 불량 걱정 없는 식단 루틴",
       "sheet": {
         "메타설명": "마이노멀 국산 서리태 두부면: 조리법, 식감과 원재료 확인 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2203,7 +2805,14 @@
         "제품명": "마이노멀 국산 서리태 두부면"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "791bd27de8a1bc006bab9007feab34dfd010ddec36683acacfb72101dca1af50",
+          "afterHash": "c4647dfc1ffb2a399320bfde236b4403d2aa116339099844a6e9bbf77d5e64b8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 국산 서리태 두부면: 조리법, 식감과 원재료 확인 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2216,8 +2825,8 @@
       }
     },
     "mynormal-low-carb-cafe-syrup-honest-review": {
-      "coreHash": "fc2501dd66adc15bf0557ac04dd156d719cc1bf056397cf20b80db69a3f3511f",
-      "title": "마이노멀 저당 카페시럽: 특징과 구매 전 확인사항",
+      "coreHash": "b14fa783fa1f5fc768e8e526299380475d7c147024ba93c6def99fff45283de2",
+      "title": "마이노멀 카페시럽( 저당 저칼로리 ) 당류 걱정 없는 홈카페 필수템의 맛과 솔직한 아쉬움",
       "sheet": {
         "메타설명": "마이노멀 저당 카페시럽: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2228,7 +2837,14 @@
         "제품명": "마이노멀 저당 카페시럽"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "fc2501dd66adc15bf0557ac04dd156d719cc1bf056397cf20b80db69a3f3511f",
+          "afterHash": "b14fa783fa1f5fc768e8e526299380475d7c147024ba93c6def99fff45283de2"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 카페시럽: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2242,8 +2858,8 @@
       }
     },
     "mynormal-low-sugar-fig-jam-spread-curation-review": {
-      "coreHash": "fcf67a4f129a6de440c3894e1891aad8202255e0233767138d2f4930b79c5839",
-      "title": "마이노멀 저당 무화과잼 스프레드: 특징과 구매 전 확인사항",
+      "coreHash": "dd3649b1c357fa676ceadc09397571c92bec8db21732eb3f48529f692baefdf8",
+      "title": "마이노멀 맛있는 저당 무화과 잼 스프레드 과육의 식감과 보관 시 치명적인 단점",
       "sheet": {
         "메타설명": "마이노멀 저당 무화과잼 스프레드: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2254,7 +2870,14 @@
         "제품명": "마이노멀 저당 무화과잼 스프레드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "fcf67a4f129a6de440c3894e1891aad8202255e0233767138d2f4930b79c5839",
+          "afterHash": "dd3649b1c357fa676ceadc09397571c92bec8db21732eb3f48529f692baefdf8"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 무화과잼 스프레드: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2268,8 +2891,8 @@
       }
     },
     "mynormal-low-sugar-yuzu-tea-curation": {
-      "coreHash": "7f4537ebc846ced29714c7819d2b20d25ef6b367ed511d30fecbc9c7328270a7",
-      "title": "마이노멀 저당 유자청: 특징과 구매 전 확인사항",
+      "coreHash": "6fc920f33bd53d02841fc04a100a5a84d25db54444c6d98a9ad08ab845c242bd",
+      "title": "마이노멀 100% 국내산 저당 유자청(국산 고흥 유자 유자차), 혈당 걱정 덜어낸 싱그러운 향과 묽은 점도",
       "sheet": {
         "메타설명": "마이노멀 저당 유자청: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2280,7 +2903,14 @@
         "제품명": "마이노멀 저당 유자청"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "7f4537ebc846ced29714c7819d2b20d25ef6b367ed511d30fecbc9c7328270a7",
+          "afterHash": "6fc920f33bd53d02841fc04a100a5a84d25db54444c6d98a9ad08ab845c242bd"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 유자청: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2294,8 +2924,8 @@
       }
     },
     "mynormal-bulletproof-coffee-signature-review": {
-      "coreHash": "39cc5404f7d9547c764019eec3755b05c6470d471aaaa6d7e069d84827d03f94",
-      "title": "마이노멀 방탄커피 시그니처: 특징과 구매 전 확인사항",
+      "coreHash": "b5db3e0bdef8b490f01770e0c9b7cceab9e32267de0d1e7db05f630d66749b48",
+      "title": "마이노멀 방탄커피 시그니처 포만감의 실체와 복통 주의점",
       "sheet": {
         "메타설명": "마이노멀 방탄커피 시그니처: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2306,7 +2936,14 @@
         "제품명": "마이노멀 방탄커피 시그니처"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "39cc5404f7d9547c764019eec3755b05c6470d471aaaa6d7e069d84827d03f94",
+          "afterHash": "b5db3e0bdef8b490f01770e0c9b7cceab9e32267de0d1e7db05f630d66749b48"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 방탄커피 시그니처: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2320,8 +2957,8 @@
       }
     },
     "mynormal-rice-low-sugar-cooking-wine-review": {
-      "coreHash": "582bd2dd9c11469be7519fab0db2e098e87cd9f8342fd9d13471774a619f221f",
-      "title": "마이노멀 우리쌀 저당 맛술: 특징과 구매 전 확인사항",
+      "coreHash": "4621f2e711a68ee33bb9412a20b60641f68f5e7daff27012c8a0ca59a5d2880a",
+      "title": "마이노멀 우리쌀 저당 맛술 요리주 요리술, 혈당 걱정 없이 감칠맛과 잡내를 동시에 잡은 주방의 치트키",
       "sheet": {
         "메타설명": "마이노멀 우리쌀 저당 맛술: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2332,7 +2969,14 @@
         "제품명": "마이노멀 우리쌀 저당 맛술"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "582bd2dd9c11469be7519fab0db2e098e87cd9f8342fd9d13471774a619f221f",
+          "afterHash": "4621f2e711a68ee33bb9412a20b60641f68f5e7daff27012c8a0ca59a5d2880a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 우리쌀 저당 맛술: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2346,8 +2990,8 @@
       }
     },
     "mynormal-low-sugar-apple-cinnamon-jam-review": {
-      "coreHash": "c27fa3c7fe4ee20c9603663839726dc7fd09d140c833cc0f1f2c2feab6107fa5",
-      "title": "마이노멀 저당 애플시나몬잼: 특징과 구매 전 확인사항",
+      "coreHash": "bf04e193faee4c2a617c24c56ad291a25caadf8fb72214dd793f901f977787c6",
+      "title": "마이노멀 저당 저칼로리 애플시나몬잼 (사과잼, 애플잼) 아삭한 과육의 미학부터 빠른 변질 주의점",
       "sheet": {
         "메타설명": "마이노멀 저당 애플시나몬잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2358,7 +3002,14 @@
         "제품명": "마이노멀 저당 애플시나몬잼"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.240Z",
+          "beforeHash": "c27fa3c7fe4ee20c9603663839726dc7fd09d140c833cc0f1f2c2feab6107fa5",
+          "afterHash": "bf04e193faee4c2a617c24c56ad291a25caadf8fb72214dd793f901f977787c6"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 애플시나몬잼: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2372,8 +3023,8 @@
       }
     },
     "mynormal-low-sugar-maesil-syrup-honest-review": {
-      "coreHash": "5eedbeb28d0ccc62b6d4141dd76340a538d2aaecae4c95129d8ba3c8054ffe20",
-      "title": "마이노멀 저당 매실청: 특징과 구매 전 확인사항",
+      "coreHash": "c3cc3bab8d1ec11171089e9a72b0d4a3fe0e388328c9a9e8f3d10bd19fcbc7a9",
+      "title": "마이노멀 저당 저칼로리 매실청, 다이어트 중 달콤한 소화제를 찾는다면 과연 정답일까?",
       "sheet": {
         "메타설명": "마이노멀 저당 매실청: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2384,7 +3035,14 @@
         "제품명": "마이노멀 저당 매실청"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "5eedbeb28d0ccc62b6d4141dd76340a538d2aaecae4c95129d8ba3c8054ffe20",
+          "afterHash": "c3cc3bab8d1ec11171089e9a72b0d4a3fe0e388328c9a9e8f3d10bd19fcbc7a9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 매실청: 사용량, 배합과 보관 조건 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2398,8 +3056,8 @@
       }
     },
     "mynormal-low-sugar-fruit-pudding-review": {
-      "coreHash": "28789c6ad90f0f0c9e6ac4bc27d21beb28018b00678ee33ae0afbea903fb7e25",
-      "title": "마이노멀 저당 과일푸딩: 특징과 구매 전 확인사항",
+      "coreHash": "ae260b58d365c341e3c22e0f2d4488543494cb88405cf349baf32a7f33a15d9c",
+      "title": "마이노멀 저당 과일푸딩, 달콤한 복숭아 맛과 곤약젤리와는 완전히 다른 탱글함에 빠지다",
       "sheet": {
         "메타설명": "마이노멀 저당 과일푸딩: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2410,7 +3068,14 @@
         "제품명": "마이노멀 저당 과일푸딩"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "28789c6ad90f0f0c9e6ac4bc27d21beb28018b00678ee33ae0afbea903fb7e25",
+          "afterHash": "ae260b58d365c341e3c22e0f2d4488543494cb88405cf349baf32a7f33a15d9c"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 과일푸딩: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2424,8 +3089,8 @@
       }
     },
     "mynormal-low-sugar-choco-spread-honest-review": {
-      "coreHash": "6c782a9e687ee04fae4e25e118b3aa7fa1d508728e4c424a95084c01c1613d4a",
-      "title": "마이노멀 저당 초코 스프레드: 특징과 구매 전 확인사항",
+      "coreHash": "65861bc4d94dfce5b4b2070ef237f3929114e8d0fbc22ff3b7ae7b9a5669154f",
+      "title": "마이노멀 저당 초코잼 (초코쨈, 초코 스프레드), 악마의 유혹을 끊어낸 다이어터의 구원투수",
       "sheet": {
         "메타설명": "마이노멀 저당 초코 스프레드: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2436,7 +3101,14 @@
         "제품명": "마이노멀 저당 초코 스프레드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "6c782a9e687ee04fae4e25e118b3aa7fa1d508728e4c424a95084c01c1613d4a",
+          "afterHash": "65861bc4d94dfce5b4b2070ef237f3929114e8d0fbc22ff3b7ae7b9a5669154f"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 초코 스프레드: 질감, 활용법과 개봉 후 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2450,8 +3122,8 @@
       }
     },
     "mynormal-low-sugar-bibim-sauce-curation": {
-      "coreHash": "d42a6654e6f570111aa700bdde3396b13a6cabe15c5c29d27d342b120086588e",
-      "title": "마이노멀 저당 비빔장: 특징과 구매 전 확인사항",
+      "coreHash": "d8e87e9873c55363b76750a5c2e478cb142070bd498b244d4bf1a96d4d11338a",
+      "title": "마이노멀 저당 비빔장 소스 비빔면소스, 다이어트 식단에 타협 없는 감칠맛을 더하는 비결",
       "sheet": {
         "메타설명": "마이노멀 저당 비빔장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2462,7 +3134,14 @@
         "제품명": "마이노멀 저당 비빔장"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "d42a6654e6f570111aa700bdde3396b13a6cabe15c5c29d27d342b120086588e",
+          "afterHash": "d8e87e9873c55363b76750a5c2e478cb142070bd498b244d4bf1a96d4d11338a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 비빔장: 조리 활용, 영양표시와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2476,8 +3155,8 @@
       }
     },
     "mynormal-low-sugar-icebar-honest-curation": {
-      "coreHash": "b89a20a69257ce8b5a069f0af829e507d1132765ad1a7ea53748c4ed1fb87f67",
-      "title": "마이노멀 저당 아이스바: 특징과 구매 전 확인사항",
+      "coreHash": "82a12e056f0dd803b9b2193c07910740b807ce0fa69fd98f33252b9c96dc60ef",
+      "title": "마이노멀 저당 아이스바, 속세의 초코 코팅에 반했다가도 망설이게 되는 솔직한 맛과 단점",
       "sheet": {
         "메타설명": "마이노멀 저당 아이스바: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
         "작성일": "",
@@ -2488,7 +3167,14 @@
         "제품명": "마이노멀 저당 아이스바"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "b89a20a69257ce8b5a069f0af829e507d1132765ad1a7ea53748c4ed1fb87f67",
+          "afterHash": "82a12e056f0dd803b9b2193c07910740b807ce0fa69fd98f33252b9c96dc60ef"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "마이노멀 저당 아이스바: 1회 섭취량, 원재료와 보관 등 구매 전 알아둘 내용을 정리했습니다. 표시사항과 실제 사용량을 비교해 선택하세요.",
@@ -2502,8 +3188,8 @@
       }
     },
     "allbareun-firm-mattress-ss-hard-review": {
-      "coreHash": "999dc3b76e4180c8ab9f2d1330ba196841027d96f169a124d8d6675dbe83bf0e",
-      "title": "올바른침대 바른 허리 매트리스 SS 하드: 특징과 구매 전 확인사항",
+      "coreHash": "b28f4a10b7ff96272f05ce17b3177aa708cb32ff42e88cc3d88a7e2476fe2f26",
+      "title": "올바른침대 허리 건강에 좋은 바른 허리 매트리스 SS(슈퍼싱글), 하드 극찬 포인트와 현실적 단점 총정리",
       "sheet": {
         "메타설명": "올바른침대 바른 허리 매트리스 SS 하드: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2514,7 +3200,14 @@
         "제품명": "올바른침대 바른 허리 매트리스 SS 하드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.241Z",
+          "beforeHash": "999dc3b76e4180c8ab9f2d1330ba196841027d96f169a124d8d6675dbe83bf0e",
+          "afterHash": "b28f4a10b7ff96272f05ce17b3177aa708cb32ff42e88cc3d88a7e2476fe2f26"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 바른 허리 매트리스 SS 하드: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2529,8 +3222,8 @@
       }
     },
     "olbareun-bed-storage-led-head-single-review": {
-      "coreHash": "7f07e254595e07842290a5870d0c78d7eea3fab3f7d963f70d6e0f478ab050be",
-      "title": "올바른침대 LED 수납헤드 침대프레임 싱글: 특징과 구매 전 확인사항",
+      "coreHash": "c0bf7be28eca493ad97a13c3dd092a0de9e03b76b733a9e7b07aed1e27ee20c1",
+      "title": "올바른침대 바른수납 침대프레임 LED수납헤드 싱글S, 좁은 방의 공간 혁명을 이끄는 압도적 수납력과 솔직한 실사용 가이드",
       "sheet": {
         "메타설명": "올바른침대 LED 수납헤드 침대프레임 싱글: 설치 치수, 수납과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2541,7 +3234,14 @@
         "제품명": "올바른침대 LED 수납헤드 침대프레임 싱글"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.245Z",
+          "beforeHash": "7f07e254595e07842290a5870d0c78d7eea3fab3f7d963f70d6e0f478ab050be",
+          "afterHash": "c0bf7be28eca493ad97a13c3dd092a0de9e03b76b733a9e7b07aed1e27ee20c1"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 LED 수납헤드 침대프레임 싱글: 설치 치수, 수납과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2554,8 +3254,8 @@
       }
     },
     "olbareun-cushion-nohead-bed-frame-review": {
-      "coreHash": "91373029943cc6f415d2202e152644d5783bdb5642f34da57d414230e7dc4d40",
-      "title": "올바른침대 쿠션형 무헤드 침대프레임 SS·S: 특징과 구매 전 확인사항",
+      "coreHash": "4fb2ad46c8bef1279b2f6800b5178675a32c35cdb39faa72b1892f96832f91e7",
+      "title": "올바른침대 바른 쿠션형 침대프레임 무헤드 SS&S겸용, 좁은 방의 공간 혁신과 안전한 모서리 쿠셔닝이 주는 일상의 안락함",
       "sheet": {
         "메타설명": "올바른침대 쿠션형 무헤드 침대프레임 SS·S: 설치 치수, 수납과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2566,7 +3266,14 @@
         "제품명": "올바른침대 쿠션형 무헤드 침대프레임 SS·S"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.245Z",
+          "beforeHash": "91373029943cc6f415d2202e152644d5783bdb5642f34da57d414230e7dc4d40",
+          "afterHash": "4fb2ad46c8bef1279b2f6800b5178675a32c35cdb39faa72b1892f96832f91e7"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 쿠션형 무헤드 침대프레임 SS·S: 설치 치수, 수납과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2579,8 +3286,8 @@
       }
     },
     "bareun-hotel-mattress-ss-medium-hard-review": {
-      "coreHash": "729b99e451cdedc4979689201a993123f0db82d4b3169dfac281f0f9ccea9e52",
-      "title": "올바른침대 바른호텔 매트리스 SS 미디엄하드: 특징과 구매 전 확인사항",
+      "coreHash": "2b4c5f99c229a1538a14eeb0671fd008973ed54cdd3375959fc5e3c81ac46e65",
+      "title": "올바른침대 편안한 휴식엔 바른호텔 매트리스 SS(슈퍼싱글), 미디엄하드 허리 지지력",
       "sheet": {
         "메타설명": "올바른침대 바른호텔 매트리스 SS 미디엄하드: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2591,7 +3298,14 @@
         "제품명": "올바른침대 바른호텔 매트리스 SS 미디엄하드"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.245Z",
+          "beforeHash": "729b99e451cdedc4979689201a993123f0db82d4b3169dfac281f0f9ccea9e52",
+          "afterHash": "2b4c5f99c229a1538a14eeb0671fd008973ed54cdd3375959fc5e3c81ac46e65"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 바른호텔 매트리스 SS 미디엄하드: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2605,8 +3319,8 @@
       }
     },
     "olbareun-couple-mattress-ss-review": {
-      "coreHash": "35178b62ba40ddba1a0093534c523b88becf1b8cf17b1f054d616694a1513261",
-      "title": "올바른침대 바른 신혼 매트리스 SS: 특징과 구매 전 확인사항",
+      "coreHash": "b0cb1431bd4061344e01b39e5b80c09a7f0101d63c0d8631f4cd5957836275a7",
+      "title": "올바른침대 커플 연인 사랑엔 바른 신혼 매트리스 SS(슈퍼싱글), 극찬 포인트와 솔직한 단점",
       "sheet": {
         "메타설명": "올바른침대 바른 신혼 매트리스 SS: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2617,7 +3331,14 @@
         "제품명": "올바른침대 바른 신혼 매트리스 SS"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.245Z",
+          "beforeHash": "35178b62ba40ddba1a0093534c523b88becf1b8cf17b1f054d616694a1513261",
+          "afterHash": "b0cb1431bd4061344e01b39e5b80c09a7f0101d63c0d8631f4cd5957836275a7"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 바른 신혼 매트리스 SS: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2632,8 +3353,8 @@
       }
     },
     "albarun-bed-hotel-mattress-lk1800-medium-review": {
-      "coreHash": "016740102903e7c8fa4c5cc7f2c2f60441ca33dbe0b6eb71aba875b64234aa62",
-      "title": "올바른침대 바른호텔 매트리스 LK1800 미디엄: 특징과 구매 전 확인사항",
+      "coreHash": "ea3094c68f29489a76f3c522ffa76bde3bd50bfe28f6f3360beeb53e823798f9",
+      "title": "올바른침대 편안한 휴식엔 바른호텔 매트리스 LK(라지킹)1800, 미디엄, 5성급 스위트룸의 포근한 감싸임과 탄탄한 허리 지지력을 집으로 들이는 가이드",
       "sheet": {
         "메타설명": "올바른침대 바른호텔 매트리스 LK1800 미디엄: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2644,7 +3365,14 @@
         "제품명": "올바른침대 바른호텔 매트리스 LK1800 미디엄"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.245Z",
+          "beforeHash": "016740102903e7c8fa4c5cc7f2c2f60441ca33dbe0b6eb71aba875b64234aa62",
+          "afterHash": "ea3094c68f29489a76f3c522ffa76bde3bd50bfe28f6f3360beeb53e823798f9"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "올바른침대 바른호텔 매트리스 LK1800 미디엄: 크기, 경도와 설치 조건 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2658,8 +3386,8 @@
       }
     },
     "duoback-t-zero-mesh-office-student-chair-curation": {
-      "coreHash": "9fff7298348dc020057203991a445f889a7e7a21f1770ddfbbc72aea3f7bc1b0",
-      "title": "듀오백 T-ZERO 메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "4c924d474e6d5906c17560a1757de4b06572b9238138169dfb674dc60b8e456b",
+      "title": "듀오백의자 T-ZERO사무용 사무실 공부 메쉬 학생 의자, 좁은 공간과 장시간 착석을 모두 잡은의자",
       "sheet": {
         "메타설명": "듀오백 T-ZERO 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2670,7 +3398,14 @@
         "제품명": "듀오백 T-ZERO 메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "9fff7298348dc020057203991a445f889a7e7a21f1770ddfbbc72aea3f7bc1b0",
+          "afterHash": "4c924d474e6d5906c17560a1757de4b06572b9238138169dfb674dc60b8e456b"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 T-ZERO 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2686,8 +3421,8 @@
       }
     },
     "duoback-q1-airo-fullmesh-desk-chair-review": {
-      "coreHash": "3e3c382a48838a6c91deea0bd1098658456a6af1bbce7714f8256ec9a898a703",
-      "title": "듀오백 Q1 AIRO 풀메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "3ec76ea665983aae278847caa20d983cf6f290b116eb0df5b75039a1b5b574dd",
+      "title": "듀오백 Q1 AIRO 사무용 풀메쉬 컴퓨터 책상 높이조절 편한의자 일반베이스, 장시간 착석에도 쾌적할까?",
       "sheet": {
         "메타설명": "듀오백 Q1 AIRO 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2698,7 +3433,14 @@
         "제품명": "듀오백 Q1 AIRO 풀메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "3e3c382a48838a6c91deea0bd1098658456a6af1bbce7714f8256ec9a898a703",
+          "afterHash": "3ec76ea665983aae278847caa20d983cf6f290b116eb0df5b75039a1b5b574dd"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 Q1 AIRO 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2713,8 +3455,8 @@
       }
     },
     "duoback-bravo-premium-brp-200mn-curation-review": {
-      "coreHash": "f4da717f5c1b7d792eaf14b567a975ca1596d7d1869db51ff3f8227558ce336f",
-      "title": "듀오백 브라보 프리미엄 BRP-200MN: 특징과 구매 전 확인사항",
+      "coreHash": "2eb43653188de81879f36ab0ba5750263ad303d21ee6f694e6115c657a09c625",
+      "title": "듀오백 브라보프리미엄 올메쉬 BRP-200MN 사무용 사무실 공부 학생 메쉬의자 일반베이스",
       "sheet": {
         "메타설명": "듀오백 브라보 프리미엄 BRP-200MN: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2725,7 +3467,14 @@
         "제품명": "듀오백 브라보 프리미엄 BRP-200MN"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "f4da717f5c1b7d792eaf14b567a975ca1596d7d1869db51ff3f8227558ce336f",
+          "afterHash": "2eb43653188de81879f36ab0ba5750263ad303d21ee6f694e6115c657a09c625"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 브라보 프리미엄 BRP-200MN: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2739,8 +3488,8 @@
       }
     },
     "duoback-bravo-premium-brp-200c-curation-review": {
-      "coreHash": "f6a199cedf0272dfb253165f8e01f02e95f8702457aadf14f0c270928f891d4b",
-      "title": "듀오백 브라보 프리미엄 BRP-200C: 특징과 구매 전 확인사항",
+      "coreHash": "c1c52513778256a01ed48f7f600ccf921f915c6c68b920ef5fa41d61fadd1e06",
+      "title": "듀오백 브라보 프리미엄 BRP-200C 사무용 공부 메쉬 학생 책상 의자 블랙, 일반 하루 8시간 작업자의 허리를 구원해줄의자",
       "sheet": {
         "메타설명": "듀오백 브라보 프리미엄 BRP-200C: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2751,7 +3500,14 @@
         "제품명": "듀오백 브라보 프리미엄 BRP-200C"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "f6a199cedf0272dfb253165f8e01f02e95f8702457aadf14f0c270928f891d4b",
+          "afterHash": "c1c52513778256a01ed48f7f600ccf921f915c6c68b920ef5fa41d61fadd1e06"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 브라보 프리미엄 BRP-200C: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2765,8 +3521,8 @@
       }
     },
     "duoback-t-two-all-mesh-chair-review-guide": {
-      "coreHash": "74d2f3a8d97da1911a3c50edb56169d181b1f5fe99e7fbf82bae8130ad588c08",
-      "title": "듀오백 T-TWO 올메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "4685dad1cb623aa0832b3832fdc7385090636acca95f5fc7ecfd7d5f3990025a",
+      "title": "듀오백 T-TWO 올메쉬 사무용 컴퓨터 책상 학생 공부 의자(좌판커버포함), 땀 많은 재택러와 수험생에게 구원투수가 될까?",
       "sheet": {
         "메타설명": "듀오백 T-TWO 올메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2777,7 +3533,14 @@
         "제품명": "듀오백 T-TWO 올메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "74d2f3a8d97da1911a3c50edb56169d181b1f5fe99e7fbf82bae8130ad588c08",
+          "afterHash": "4685dad1cb623aa0832b3832fdc7385090636acca95f5fc7ecfd7d5f3990025a"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 T-TWO 올메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2791,8 +3554,8 @@
       }
     },
     "duoback-t-one-mesh-ergonomic-chair-review": {
-      "coreHash": "67f8f5ad4c0e818913aef3107b2422190aa72dc8af882bf7fdec61f888f55f52",
-      "title": "듀오백 T-ONE 메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "4a885a0ce81ea841b8bc54d73a5e9acaedc7d68c6c6cb0d4d2333d00f4c0ec33",
+      "title": "듀오백 T-ONE 메쉬 몰입형 집중력 학생 공부 사무용 높이조절형 의자 체형별 장단점",
       "sheet": {
         "메타설명": "듀오백 T-ONE 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2803,7 +3566,14 @@
         "제품명": "듀오백 T-ONE 메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "67f8f5ad4c0e818913aef3107b2422190aa72dc8af882bf7fdec61f888f55f52",
+          "afterHash": "4a885a0ce81ea841b8bc54d73a5e9acaedc7d68c6c6cb0d4d2333d00f4c0ec33"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 T-ONE 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2818,8 +3588,8 @@
       }
     },
     "d300": {
-      "coreHash": "22be2a79c80cc9afdbf30d0f5db195426c753d475fe20911b620e2faf707509d",
-      "title": "듀오백 에르고백 D300 풀메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "5acaad4d523456fef063c0194073c3fc7e3ea61b31f417f47126aa901198f1eb",
+      "title": "듀오백 에르고백 D300 하이엔드 풀메쉬 사무용 사무실 컴퓨터고급 의자",
       "sheet": {
         "메타설명": "듀오백 에르고백 D300 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2830,7 +3600,14 @@
         "제품명": "듀오백 에르고백 D300 풀메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "22be2a79c80cc9afdbf30d0f5db195426c753d475fe20911b620e2faf707509d",
+          "afterHash": "5acaad4d523456fef063c0194073c3fc7e3ea61b31f417f47126aa901198f1eb"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 에르고백 D300 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2844,8 +3621,8 @@
       }
     },
     "duoback-d-zero-a-black-ergonomic-desk-chair-review": {
-      "coreHash": "4814568a3d2be3c56a18a91a67f865e90d81840e1366d62cca7c23396398b6b7",
-      "title": "듀오백 D-ZERO-A 블랙 의자: 특징과 구매 전 확인사항",
+      "coreHash": "90f83eca9d610a3cfd90247536e9165d80479a52e0d6578234038c3f8792dea1",
+      "title": "듀오백 D-ZERO-A 사무용 사무실 공부 학생 책상 의자 블랙, 20만 원대 가성비 데스크 체어의 숨은 실력과 현실적인 한계 분석",
       "sheet": {
         "메타설명": "듀오백 D-ZERO-A 블랙 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2856,7 +3633,14 @@
         "제품명": "듀오백 D-ZERO-A 블랙 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "4814568a3d2be3c56a18a91a67f865e90d81840e1366d62cca7c23396398b6b7",
+          "afterHash": "90f83eca9d610a3cfd90247536e9165d80479a52e0d6578234038c3f8792dea1"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 D-ZERO-A 블랙 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2871,8 +3655,8 @@
       }
     },
     "duoback-q7-05hlda-m-mesh-chair-review": {
-      "coreHash": "5b02293605bd05f544ddf553fdc92b66dcbfdc82d1cb5c6686cfaa3252314360",
-      "title": "듀오백 Q7-05HLDA-M 메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "08641e85a42f72d766f76fa72c1bef85c7ebbdf60404307dadd90c429f013330",
+      "title": "듀오백 Q7-05HLDA-M 메쉬 사무용 컴퓨터 책상 의자 일반베이스, 하루 8시간 앉아도 허리와 엉덩이가 편안한 숨은 호불호 분석",
       "sheet": {
         "메타설명": "듀오백 Q7-05HLDA-M 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2883,7 +3667,14 @@
         "제품명": "듀오백 Q7-05HLDA-M 메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "5b02293605bd05f544ddf553fdc92b66dcbfdc82d1cb5c6686cfaa3252314360",
+          "afterHash": "08641e85a42f72d766f76fa72c1bef85c7ebbdf60404307dadd90c429f013330"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 Q7-05HLDA-M 메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2899,8 +3690,8 @@
       }
     },
     "duoback-q7-premium-mesh-q7pr-hlda-m-review": {
-      "coreHash": "2ae3a803f58f157dd9f5cb0af1ca4666f578b0bd0594200d28d7eed08d49ae14",
-      "title": "듀오백 Q7 프리미엄 Q7PR-HLDA-M: 특징과 구매 전 확인사항",
+      "coreHash": "26f96c67d55727d11c2171877fd6bcf407957c6a01311d56c1578f13d28953d3",
+      "title": "듀오백 Q7 프리미엄 메쉬좌판 Q7PR-HLDA-M 책상 컴퓨터 허리 공부 편한 메쉬 의자",
       "sheet": {
         "메타설명": "듀오백 Q7 프리미엄 Q7PR-HLDA-M: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2911,7 +3702,14 @@
         "제품명": "듀오백 Q7 프리미엄 Q7PR-HLDA-M"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "2ae3a803f58f157dd9f5cb0af1ca4666f578b0bd0594200d28d7eed08d49ae14",
+          "afterHash": "26f96c67d55727d11c2171877fd6bcf407957c6a01311d56c1578f13d28953d3"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 Q7 프리미엄 Q7PR-HLDA-M: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2926,8 +3724,8 @@
       }
     },
     "duoback-dx3-c-chair-review": {
-      "coreHash": "d29649cf0ff0c2e3ea9c42d0682087a598e8271005dfb09d2f29a371075c8568",
-      "title": "듀오백 DX3-C 의자: 특징과 구매 전 확인사항",
+      "coreHash": "6ba56e9fba39991b4e4e733d38d5e7a7854af15ff73d072cb70f788bb1db42a2",
+      "title": "듀오백 DX3-C 게임 게이밍 컴퓨터 사무실 사무용 허리에 좋은 편한 의자, 장시간 작업에도 척추가 무너지지 않는 실착 체감",
       "sheet": {
         "메타설명": "듀오백 DX3-C 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2938,7 +3736,14 @@
         "제품명": "듀오백 DX3-C 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "d29649cf0ff0c2e3ea9c42d0682087a598e8271005dfb09d2f29a371075c8568",
+          "afterHash": "6ba56e9fba39991b4e4e733d38d5e7a7854af15ff73d072cb70f788bb1db42a2"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 DX3-C 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2952,8 +3757,8 @@
       }
     },
     "duoback-t-five-full-mesh-office-chair-review": {
-      "coreHash": "cef12ff32a0e5eefaa6b3962719a0ca3ee1c5640bd5a9e1d85c35e010edef7e9",
-      "title": "듀오백 T-FIVE 풀메쉬 의자: 특징과 구매 전 확인사항",
+      "coreHash": "14dbf868f69b783ab25782fbbfde775ba4d3777669e8aa0193e893b4e2b5b788",
+      "title": "듀오백 T-FIVE 풀메쉬 프리미엄 컴퓨터 사무용 책상의자, 하루 10시간 데스크워크를 버티게 하는 구원투수일까?",
       "sheet": {
         "메타설명": "듀오백 T-FIVE 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2964,7 +3769,14 @@
         "제품명": "듀오백 T-FIVE 풀메쉬 의자"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "cef12ff32a0e5eefaa6b3962719a0ca3ee1c5640bd5a9e1d85c35e010edef7e9",
+          "afterHash": "14dbf868f69b783ab25782fbbfde775ba4d3777669e8aa0193e893b4e2b5b788"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "듀오백 T-FIVE 풀메쉬 의자: 조절 범위, 좌판 소재와 체형 적합성 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -2978,8 +3790,8 @@
       }
     },
     "stena-hato-rain-1l-humidifier-desk-review": {
-      "coreHash": "39bba7da3db8f4a36859b1099a29f59eaed827ecf64808eab9d7fdf06d3969e5",
-      "title": "스테나 하토 레인 1L 초음파 가습기: 특징과 구매 전 확인사항",
+      "coreHash": "e70260de29d20ed758dde94fd581d594c0e3dde473ce7846b3a89a0aa6bd886d",
+      "title": "스테나가습기 하토 레인 1L 초음파가습기 탁상용 사무실 소형 미니, 빗소리 물멍 감성과 실제 가습력 사이",
       "sheet": {
         "메타설명": "스테나 하토 레인 1L 초음파 가습기: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -2990,7 +3802,14 @@
         "제품명": "스테나 하토 레인 1L 초음파 가습기"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.246Z",
+          "beforeHash": "39bba7da3db8f4a36859b1099a29f59eaed827ecf64808eab9d7fdf06d3969e5",
+          "afterHash": "e70260de29d20ed758dde94fd581d594c0e3dde473ce7846b3a89a0aa6bd886d"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 하토 레인 1L 초음파 가습기: 제품 구성, 사용 조건과 구매 전 확인할 점 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3001,8 +3820,8 @@
       }
     },
     "stena-all-stainless-oven-air-fryer-22l-curation": {
-      "coreHash": "63208976e57b120d246845c7d349b946057376f1a8b4c536fa22a45dba3c98e1",
-      "title": "스테나 올스텐 오븐 에어프라이어 22L: 특징과 구매 전 확인사항",
+      "coreHash": "37d1fd5c62f83ad0bf7a4d811bbc0727cc32271e1d9cb6e26d5e8023bdabd007",
+      "title": "테나 올스텐 오븐에어프라이어 대용량 22L 스텐, 10년 차 에디터가 뜯어본 유해물질 걱정 제로의 주방 혁신과 현실적인 연마제 관리법",
       "sheet": {
         "메타설명": "스테나 올스텐 오븐 에어프라이어 22L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3013,7 +3832,14 @@
         "제품명": "스테나 올스텐 오븐 에어프라이어 22L"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "63208976e57b120d246845c7d349b946057376f1a8b4c536fa22a45dba3c98e1",
+          "afterHash": "37d1fd5c62f83ad0bf7a4d811bbc0727cc32271e1d9cb6e26d5e8023bdabd007"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 올스텐 오븐 에어프라이어 22L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3027,8 +3853,8 @@
       }
     },
     "stena-air-turbo-x8-air-fryer-8l-curation-review": {
-      "coreHash": "eff6760faec56863eb95cd2c41dbe50f252b760c5bb590758e75602579e2c0d1",
-      "title": "스테나 에어터보 X8 에어프라이어 8L: 특징과 구매 전 확인사항",
+      "coreHash": "69ed5633d54bf740d1e371c20a3549c985e55c9eed3b6676712ca7e38b0ba9ae",
+      "title": "스테나 에어터보 X8 에어프라이어 8L, 환경호르몬 걱정 없는 올스텐의 강력한 화력과 솔직한 관리 한계점 총정리",
       "sheet": {
         "메타설명": "스테나 에어터보 X8 에어프라이어 8L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3039,7 +3865,14 @@
         "제품명": "스테나 에어터보 X8 에어프라이어 8L"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "eff6760faec56863eb95cd2c41dbe50f252b760c5bb590758e75602579e2c0d1",
+          "afterHash": "69ed5633d54bf740d1e371c20a3549c985e55c9eed3b6676712ca7e38b0ba9ae"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 에어터보 X8 에어프라이어 8L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3053,8 +3886,8 @@
       }
     },
     "stena-pure-fan-plus-bldc-curation": {
-      "coreHash": "8af800903763b777cb548b8f0bd89f2915dbe4c4ab1dc86539b22ffe65b218a6",
-      "title": "스테나 퓨어팬 플러스 무선 선풍기: 특징과 구매 전 확인사항",
+      "coreHash": "c466b9da989eaf9cf1b0f70f0fffd47131a9273c2ef2de10b0296d6dd20574fc",
+      "title": "스테나 무선 선풍기 퓨어팬 플러스 저소음 BLDC 가정용",
       "sheet": {
         "메타설명": "스테나 퓨어팬 플러스 무선 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3065,7 +3898,14 @@
         "제품명": "스테나 퓨어팬 플러스 무선 선풍기"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "8af800903763b777cb548b8f0bd89f2915dbe4c4ab1dc86539b22ffe65b218a6",
+          "afterHash": "c466b9da989eaf9cf1b0f70f0fffd47131a9273c2ef2de10b0296d6dd20574fc"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 퓨어팬 플러스 무선 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3079,8 +3919,8 @@
       }
     },
     "stena-purefan-mono-multimotion-fan-review": {
-      "coreHash": "043f06574e17bfba217f4217c18a9a1644d8ee2b96106c0c1f936a56c6b2731a",
-      "title": "스테나 퓨어팬 모노 멀티모션 선풍기: 특징과 구매 전 확인사항",
+      "coreHash": "5b9574665de4d138ce7ed9cb9d2146809fde06225e46ff4293ddd0e7fc040d82",
+      "title": "스테나 퓨어팬 모노 멀티모션 선풍기, 인테리어를 해치지 않는 디자인과 입체 순환 바람",
       "sheet": {
         "메타설명": "스테나 퓨어팬 모노 멀티모션 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3091,7 +3931,14 @@
         "제품명": "스테나 퓨어팬 모노 멀티모션 선풍기"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "043f06574e17bfba217f4217c18a9a1644d8ee2b96106c0c1f936a56c6b2731a",
+          "afterHash": "5b9574665de4d138ce7ed9cb9d2146809fde06225e46ff4293ddd0e7fc040d82"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 퓨어팬 모노 멀티모션 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3105,8 +3952,8 @@
       }
     },
     "stena-purefan-eco-lifestyle-curation-review": {
-      "coreHash": "287aa60a3e74bd1029ad81fc3fedcfaeba673f95aa32f02fbc2d46d0a7cad239",
-      "title": "스테나 퓨어팬 에코 선풍기: 특징과 구매 전 확인사항",
+      "coreHash": "a14166e5fb1c9f392a3e87404ca3aa466efe853239ef64d9a6b9d6f11f167015",
+      "title": "스테나 퓨어팬 에코 가정용 선풍기 실구매 후기에서 드러난 두 가지 극찬 포인트와 놓치기 쉬운 결정적 단점 총정리",
       "sheet": {
         "메타설명": "스테나 퓨어팬 에코 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3117,7 +3964,14 @@
         "제품명": "스테나 퓨어팬 에코 선풍기"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "287aa60a3e74bd1029ad81fc3fedcfaeba673f95aa32f02fbc2d46d0a7cad239",
+          "afterHash": "a14166e5fb1c9f392a3e87404ca3aa466efe853239ef64d9a6b9d6f11f167015"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 퓨어팬 에코 선풍기: 설치 위치, 조작 방식과 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
@@ -3131,8 +3985,8 @@
       }
     },
     "stena-the-baker-21l-full-stainless-air-fryer-review": {
-      "coreHash": "cc45d4d06f684b48591cfae1fbdb23a21634ec1503ce21274e8027c38c3c6a65",
-      "title": "스테나 더 베이커 올스텐 오븐 에어프라이어 21L: 특징과 구매 전 확인사항",
+      "coreHash": "b1d808183c0aac8cd82dbdaff1001309382298e31fd101bbb77f288014e8e5b7",
+      "title": "스테나 더 베이커 올스텐 오븐 에어프라이어 21L 풀스텐 실구매 후기 총정리, 압도적인 안심감과 현실적인 단점",
       "sheet": {
         "메타설명": "스테나 더 베이커 올스텐 오븐 에어프라이어 21L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
         "작성일": "",
@@ -3143,7 +3997,14 @@
         "제품명": "스테나 더 베이커 올스텐 오븐 에어프라이어 21L"
       },
       "staleColumns": [],
-      "events": [],
+      "events": [
+        {
+          "type": "original-title-restored",
+          "observedAt": "2026-12-07T10:21:07.247Z",
+          "beforeHash": "cc45d4d06f684b48591cfae1fbdb23a21634ec1503ce21274e8027c38c3c6a65",
+          "afterHash": "b1d808183c0aac8cd82dbdaff1001309382298e31fd101bbb77f288014e8e5b7"
+        }
+      ],
       "firstObservedAt": "2026-12-07T09:42:31.696Z",
       "metadata": {
         "description": "스테나 더 베이커 올스텐 오븐 에어프라이어 21L: 용량, 설치 공간과 세척 관리 등 구매 전 알아둘 내용을 정리했습니다. 장점과 제약을 함께 비교해 자신의 사용 환경에 맞게 선택하세요.",
